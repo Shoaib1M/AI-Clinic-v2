@@ -62,7 +62,7 @@ def main() -> None:
               f"ece {row['partial']['ece']:.3f} | agent top1 {a['top1']:.4f} top3 {a['top3']:.4f} "
               f"q {a['mean_questions']:.2f} missed-urgent {a['missed_urgent_rate']:.3f} | "
               f"{row['latency_ms']:.1f} ms")
-    (RUNS / "comparison.json").write_text(json.dumps(table, indent=1))
+    (RUNS / "comparison.json").write_text(json.dumps(table, indent=1), encoding="utf-8")
     print("saved runs/comparison.json")
 
 

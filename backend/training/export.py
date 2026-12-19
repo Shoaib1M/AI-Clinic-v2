@@ -84,7 +84,7 @@ def main() -> None:
     counts = np.bincount(train.initial, minlength=kb.n_groups)
     complaints = [{"group": kb.groups[g], "question": kb.evidences[kb.groups[g]].question, "count": int(c)}
                   for g, c in sorted(enumerate(counts), key=lambda t: -t[1]) if c > 0]
-    (ARTIFACTS / "complaints.json").write_text(json.dumps(complaints, indent=1))
+    (ARTIFACTS / "complaints.json").write_text(json.dumps(complaints, indent=1), encoding="utf-8")
 
     # condition -> characteristic findings (high P(f|d) and high lift), used to ground the LLM
     present = train.X > 0
@@ -97,7 +97,7 @@ def main() -> None:
         top = [i for i in np.argsort(-score)[:12] if pf[i] >= 0.3][:8]
         assoc[c.name] = [{"feature": kb.feature_names[i], "text": describe(kb, kb.feature_names[i]),
                           "p": round(float(pf[i]), 3)} for i in top]
-    (ARTIFACTS / "associations.json").write_text(json.dumps(assoc, indent=1, ensure_ascii=False))
+    (ARTIFACTS / "associations.json").write_text(json.dumps(assoc, indent=1, ensure_ascii=False), encoding="utf-8")
 
     # demo cases: held-out test patients used by `python -m app.cli seed` and the e2e tests
     import csv
@@ -116,12 +116,12 @@ def main() -> None:
                           "evidences": json.loads(row["EVIDENCES"].replace("'", '"'))})
             if len(cases) >= 6 * kb.n_classes:
                 break
-    (ARTIFACTS / "demo_cases.json").write_text(json.dumps(cases))
+    (ARTIFACTS / "demo_cases.json").write_text(json.dumps(cases), encoding="utf-8")
 
     comparison = {}
     cmp_path = RUNS / "comparison.json"
     if cmp_path.exists():
-        comparison = json.loads(cmp_path.read_text())
+        comparison = json.loads(cmp_path.read_text(encoding="utf-8"))
     meta = {
         "run": args.run, **info,
         "inputs": kb.n_inputs, "features": kb.n_features, "groups": kb.n_groups, "classes": kb.n_classes,
@@ -130,7 +130,7 @@ def main() -> None:
         "conditions": [{"name": c.name, "icd10": c.icd10, "severity": c.severity} for c in kb.conditions],
         "dataset": "DDXPlus (Fansi Tchango et al., NeurIPS 2022 Datasets and Benchmarks), CC-BY 4.0",
     }
-    (ARTIFACTS / "model_meta.json").write_text(json.dumps(meta, indent=1))
+    (ARTIFACTS / "model_meta.json").write_text(json.dumps(meta, indent=1), encoding="utf-8")
     print("wrote likelihood.npy, complaints.json, associations.json, model_meta.json")
 
 

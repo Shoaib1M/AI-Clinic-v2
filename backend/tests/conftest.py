@@ -38,7 +38,7 @@ def kb(rt):
 
 @pytest.fixture(scope="session")
 def demo_cases():
-    return json.loads((get_settings().artifacts_dir / "demo_cases.json").read_text())
+    return json.loads((get_settings().artifacts_dir / "demo_cases.json").read_text(encoding="utf-8"))
 
 
 @pytest.fixture()

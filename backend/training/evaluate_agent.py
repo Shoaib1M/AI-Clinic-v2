@@ -62,7 +62,7 @@ def load_predictor(kb: KnowledgeBase, run: str):
     if run == "served":  # the exact artifact the API loads: artifacts/model.onnx + its calibration
         from app.ml.runtime import OnnxPredictor
 
-        meta = json.loads((ARTIFACTS / "model_meta.json").read_text())
+        meta = json.loads((ARTIFACTS / "model_meta.json").read_text(encoding="utf-8"))
         onnx = OnnxPredictor(ARTIFACTS / "model.onnx", meta.get("output", "logits"))
 
         def predict_served(x: np.ndarray) -> np.ndarray:
@@ -264,13 +264,14 @@ def main() -> None:
     r = results["full_evidence"]
     print(f"{'full_evidence':18s} top1 {r['top1']:.4f} top3 {r['top3']:.4f}")
 
-    run_name = json.loads((ARTIFACTS / "model_meta.json").read_text())["run"] if args.run == "served" else args.run
+    meta_path = ARTIFACTS / "model_meta.json"
+    run_name = json.loads(meta_path.read_text(encoding="utf-8"))["run"] if args.run == "served" else args.run
     out = {"run": run_name, "split": args.split, "patients": len(split), "temperature": temperature,
            "policies": results, "curves": curves}
     RUNS.mkdir(parents=True, exist_ok=True)
-    (RUNS / f"agent_eval_{args.run}.json").write_text(json.dumps(out, indent=1))
+    (RUNS / f"agent_eval_{args.run}.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
     if args.write:
-        (ARTIFACTS / "evaluation.json").write_text(json.dumps(out, indent=1))
+        (ARTIFACTS / "evaluation.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
         plot(out, DOCS / "img")
     print(f"saved runs/agent_eval_{args.run}.json")
 

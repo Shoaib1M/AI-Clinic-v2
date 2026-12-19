@@ -474,7 +474,7 @@
   },
   {
    "feature": "E_47",
-   "text": "Do you suffer from Crohn’s disease or ulcerative colitis (UC)?",
+   "text": "Do you suffer from Crohnâ€™s disease or ulcerative colitis (UC)?",
    "p": 0.673
   },
   {
@@ -526,7 +526,7 @@
   },
   {
    "feature": "E_23",
-   "text": "Do you ever temporarily stop breathing while you’re asleep?",
+   "text": "Do you ever temporarily stop breathing while youâ€™re asleep?",
    "p": 0.552
   },
   {
@@ -923,7 +923,7 @@
    "p": 0.596
   }
  ],
- "Guillain-Barré syndrome": [
+ "Guillain-BarrÃ© syndrome": [
   {
    "feature": "E_83",
    "text": "Have you noticed weakness in your facial muscles and/or eyes?",
@@ -1425,7 +1425,7 @@
   },
   {
    "feature": "E_95",
-   "text": "Do you have Parkinson’s disease?",
+   "text": "Do you have Parkinsonâ€™s disease?",
    "p": 0.652
   },
   {

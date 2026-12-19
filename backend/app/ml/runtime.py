@@ -61,15 +61,15 @@ _lock = threading.Lock()
 
 def load(artifacts: Path, config: AgentConfig | None = None) -> Runtime:
     kb = KnowledgeBase.from_files(artifacts / "release_evidences.json", artifacts / "release_conditions.json")
-    meta = json.loads((artifacts / "model_meta.json").read_text())
+    meta = json.loads((artifacts / "model_meta.json").read_text(encoding="utf-8"))
     predictor = OnnxPredictor(artifacts / "model.onnx", meta.get("output", "logits"))
     L = np.load(artifacts / "likelihood.npy")
     triage = Triage(kb, meta.get("urgent_threshold", 0.35), meta.get("critical_threshold", 0.2))
     agent = IntakeAgent(kb, predictor, L, meta["temperature"], config or AgentConfig(), triage)
-    complaints = json.loads((artifacts / "complaints.json").read_text())
-    associations = json.loads((artifacts / "associations.json").read_text())
+    complaints = json.loads((artifacts / "complaints.json").read_text(encoding="utf-8"))
+    associations = json.loads((artifacts / "associations.json").read_text(encoding="utf-8"))
     ev = artifacts / "evaluation.json"
-    evaluation = json.loads(ev.read_text()) if ev.exists() else None
+    evaluation = json.loads(ev.read_text(encoding="utf-8")) if ev.exists() else None
     return Runtime(kb, agent, meta, complaints, associations, evaluation)
 
 

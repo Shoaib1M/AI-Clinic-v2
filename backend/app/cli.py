@@ -116,7 +116,7 @@ def seed(reset: bool, use_connected: bool = False) -> None:
         doc["_id"] = db.patients.insert_one(doc).inserted_id
         patients.append(doc)
 
-    cases = json.loads((Path(s.artifacts_dir) / "demo_cases.json").read_text())
+    cases = json.loads((Path(s.artifacts_dir) / "demo_cases.json").read_text(encoding="utf-8"))
     tz = clinic_tz()
     today = datetime.now(tz).date()
 
