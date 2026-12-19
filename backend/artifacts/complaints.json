@@ -1,0 +1,482 @@
+[
+ {
+  "group": "E_53",
+  "question": "Do you have pain somewhere, related to your reason for consulting?",
+  "count": 188480
+ },
+ {
+  "group": "E_66",
+  "question": "Are you experiencing shortness of breath or difficulty breathing in a significant way?",
+  "count": 86081
+ },
+ {
+  "group": "E_201",
+  "question": "Do you have a cough?",
+  "count": 75741
+ },
+ {
+  "group": "E_181",
+  "question": "Do you have nasal congestion or a clear runny nose?",
+  "count": 49190
+ },
+ {
+  "group": "E_91",
+  "question": "Do you have a fever (either felt or measured with a thermometer)?",
+  "count": 42317
+ },
+ {
+  "group": "E_129",
+  "question": "Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for?",
+  "count": 26917
+ },
+ {
+  "group": "E_45",
+  "question": "Have you been coughing up blood?",
+  "count": 24216
+ },
+ {
+  "group": "E_151",
+  "question": "Do you have swelling in one or more areas of your body?",
+  "count": 23220
+ },
+ {
+  "group": "E_50",
+  "question": "Have you had significantly increased sweating?",
+  "count": 20673
+ },
+ {
+  "group": "E_77",
+  "question": "Do you have a cough that produces colored or more abundant sputum than usual?",
+  "count": 20508
+ },
+ {
+  "group": "E_155",
+  "question": "Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations?",
+  "count": 18769
+ },
+ {
+  "group": "E_148",
+  "question": "Are you feeling nauseous or do you feel like vomiting?",
+  "count": 18541
+ },
+ {
+  "group": "E_214",
+  "question": "Have you noticed a wheezing sound when you exhale?",
+  "count": 18539
+ },
+ {
+  "group": "E_89",
+  "question": "Do you constantly feel fatigued or do you have non-restful sleep?",
+  "count": 17857
+ },
+ {
+  "group": "E_218",
+  "question": "Do you have symptoms that are increased with physical exertion but alleviated with rest?",
+  "count": 16344
+ },
+ {
+  "group": "E_194",
+  "question": "Have you noticed a high pitched sound when breathing in?",
+  "count": 15696
+ },
+ {
+  "group": "E_82",
+  "question": "Do you feel lightheaded and dizzy or do you feel like you are about to faint?",
+  "count": 15279
+ },
+ {
+  "group": "E_97",
+  "question": "Do you have a sore throat?",
+  "count": 15231
+ },
+ {
+  "group": "E_220",
+  "question": "Do you have pain that is increased when you breathe in deeply?",
+  "count": 13573
+ },
+ {
+  "group": "E_144",
+  "question": "Do you have diffuse (widespread) muscle pain?",
+  "count": 12670
+ },
+ {
+  "group": "E_76",
+  "question": "Do you feel slightly dizzy or lightheaded?",
+  "count": 12559
+ },
+ {
+  "group": "E_217",
+  "question": "Are your symptoms worse when lying down and alleviated while sitting up?",
+  "count": 11827
+ },
+ {
+  "group": "E_88",
+  "question": "Do you feel so tired that you are unable to do your usual activities or are you stuck in your bed all day long?",
+  "count": 10090
+ },
+ {
+  "group": "E_162",
+  "question": "Have you had an involuntary weight loss over the last 3 months?",
+  "count": 9446
+ },
+ {
+  "group": "E_212",
+  "question": "Have you noticed that the tone of your voice has become deeper, softer or hoarse?",
+  "count": 9426
+ },
+ {
+  "group": "E_51",
+  "question": "Have you had diarrhea or an increase in stool frequency?",
+  "count": 8942
+ },
+ {
+  "group": "E_161",
+  "question": "Have you recently had a loss of appetite or do you get full more quickly then usually?",
+  "count": 8458
+ },
+ {
+  "group": "E_9",
+  "question": "Do you have swollen or painful lymph nodes?",
+  "count": 7532
+ },
+ {
+  "group": "E_169",
+  "question": "Is your nose or the back of your throat itchy?",
+  "count": 6976
+ },
+ {
+  "group": "E_103",
+  "question": "Have you lost your sense of smell?",
+  "count": 6963
+ },
+ {
+  "group": "E_140",
+  "question": "Have you recently had stools that were black (like coal)?",
+  "count": 6496
+ },
+ {
+  "group": "E_182",
+  "question": "Do you have greenish or yellowish nasal discharge?",
+  "count": 6413
+ },
+ {
+  "group": "E_175",
+  "question": "Have you noticed any new fatigue, generalized and vague discomfort, diffuse (widespread) muscle aches or a change in your general well-being related to your consultation today?",
+  "count": 6054
+ },
+ {
+  "group": "E_170",
+  "question": "Do you have severe itching in one or both eyes?",
+  "count": 6013
+ },
+ {
+  "group": "E_159",
+  "question": "Did you lose consciousness?",
+  "count": 5830
+ },
+ {
+  "group": "E_157",
+  "question": "Have you recently had numbness, loss of sensation or tingling, in both arms and legs and around your mouth?",
+  "count": 5758
+ },
+ {
+  "group": "E_96",
+  "question": "Have you gained weight recently?",
+  "count": 5597
+ },
+ {
+  "group": "E_203",
+  "question": "Do you have intense coughing fits?",
+  "count": 5459
+ },
+ {
+  "group": "E_172",
+  "question": "Do you have a hard time opening/raising one or both eyelids?",
+  "count": 5392
+ },
+ {
+  "group": "E_84",
+  "question": "Do you feel weakness in both arms and/or both legs?",
+  "count": 5381
+ },
+ {
+  "group": "E_127",
+  "question": "Do you feel that your eyes produce excessive tears?",
+  "count": 4984
+ },
+ {
+  "group": "E_179",
+  "question": "Have you noticed light red blood or blood clots in your stool?",
+  "count": 4923
+ },
+ {
+  "group": "E_154",
+  "question": "Is your skin much paler than usual?",
+  "count": 4918
+ },
+ {
+  "group": "E_164",
+  "question": "Do you feel your heart is beating very irregularly or in a disorganized pattern?",
+  "count": 4770
+ },
+ {
+  "group": "E_176",
+  "question": "Did you previously, or do you currently, have any weakness/paralysis in one or more of your limbs or in your face?",
+  "count": 4499
+ },
+ {
+  "group": "E_210",
+  "question": "Have you recently thrown up blood or something resembling coffee beans?",
+  "count": 4471
+ },
+ {
+  "group": "E_65",
+  "question": "Do you have difficulty swallowing, or have a feeling of discomfort/blockage when swallowing?",
+  "count": 4449
+ },
+ {
+  "group": "E_173",
+  "question": "Do you have a burning sensation that starts in your stomach then goes up into your throat, and can be associated with a bitter taste in your mouth?",
+  "count": 4441
+ },
+ {
+  "group": "E_219",
+  "question": "Are your symptoms more prominent at night?",
+  "count": 4385
+ },
+ {
+  "group": "E_215",
+  "question": "Do you have symptoms that get worse after eating?",
+  "count": 4382
+ },
+ {
+  "group": "E_177",
+  "question": "Do you currently, or did you ever, have numbness, loss of sensitivity or tingling anywhere on your body?",
+  "count": 4232
+ },
+ {
+  "group": "E_114",
+  "question": "Are you more irritable or has your mood been very unstable recently?",
+  "count": 4140
+ },
+ {
+  "group": "E_14",
+  "question": "Do you have chest pain even at rest?",
+  "count": 4088
+ },
+ {
+  "group": "E_94",
+  "question": "Have you had chills or shivers?",
+  "count": 4054
+ },
+ {
+  "group": "E_92",
+  "question": "Did your cheeks suddenly turn red?",
+  "count": 3712
+ },
+ {
+  "group": "E_193",
+  "question": "Do you have annoying muscle spasms in your face, neck or any other part of your body?",
+  "count": 3518
+ },
+ {
+  "group": "E_168",
+  "question": "Do you have trouble keeping your tongue in your mouth?",
+  "count": 3484
+ },
+ {
+  "group": "E_192",
+  "question": "Do you feel that muscle spasms or soreness in your neck are keeping you from turning your head to one side?",
+  "count": 3422
+ },
+ {
+  "group": "E_205",
+  "question": "Do you suddenly have difficulty or an inability to open your mouth or have jaw pain when opening it?",
+  "count": 3352
+ },
+ {
+  "group": "E_128",
+  "question": "Have you ever felt like you were suffocating for a very short time associated with inability to breathe or speak?",
+  "count": 3073
+ },
+ {
+  "group": "E_211",
+  "question": "Have you vomited several times or have you made several efforts to vomit?",
+  "count": 3065
+ },
+ {
+  "group": "E_166",
+  "question": "Did you vomit after coughing?",
+  "count": 3040
+ },
+ {
+  "group": "E_180",
+  "question": "Are you unable to control the direction of your eyes?",
+  "count": 3013
+ },
+ {
+  "group": "E_83",
+  "question": "Have you noticed weakness in your facial muscles and/or eyes?",
+  "count": 3010
+ },
+ {
+  "group": "E_43",
+  "question": "Have you lost consciousness associated with violent and sustained muscle contractions or had an absence episode?",
+  "count": 2914
+ },
+ {
+  "group": "E_74",
+  "question": "Have you noticed a diffuse (widespread) redness in one or both eyes?",
+  "count": 2901
+ },
+ {
+  "group": "E_30",
+  "question": "Do you feel your abdomen is bloated or distended (swollen due to pressure from inside)?",
+  "count": 2843
+ },
+ {
+  "group": "E_221",
+  "question": "Are the symptoms or pain increased with coughing, with an effort like lifting a weight or from forcing a bowel movement?",
+  "count": 2833
+ },
+ {
+  "group": "E_13",
+  "question": "Do you find that your symptoms have worsened over the last 2 weeks and that progressively less effort is required to cause the symptoms?",
+  "count": 2726
+ },
+ {
+  "group": "E_93",
+  "question": "Do you have numbness, loss of sensation or tingling in the feet?",
+  "count": 2718
+ },
+ {
+  "group": "E_42",
+  "question": "Have you been in contact with or ate something that you have an allergy to?",
+  "count": 2705
+ },
+ {
+  "group": "E_188",
+  "question": "Do you have pale stools and dark urine?",
+  "count": 2697
+ },
+ {
+  "group": "E_111",
+  "question": "Do you feel like you are dying or were you afraid that you were about do die?",
+  "count": 2542
+ },
+ {
+  "group": "E_156",
+  "question": "Have you had weakness or paralysis on one side of the face, which may still be present or completely resolved?",
+  "count": 2518
+ },
+ {
+  "group": "E_190",
+  "question": "Have you noticed that you produce more saliva than usual?",
+  "count": 2472
+ },
+ {
+  "group": "E_171",
+  "question": "Do you feel like you are detached from your own body or your surroundings?",
+  "count": 2344
+ },
+ {
+  "group": "E_52",
+  "question": "Do you have the perception of seeing two images of a single object seen overlapping or adjacent to each other (double vision)?",
+  "count": 2331
+ },
+ {
+  "group": "E_63",
+  "question": "Do you have difficulty articulating words/speaking?",
+  "count": 2300
+ },
+ {
+  "group": "E_163",
+  "question": "Have you had any vaginal discharge?",
+  "count": 2283
+ },
+ {
+  "group": "E_150",
+  "question": "Have you been able to pass stools or gas since your symptoms increased?",
+  "count": 2271
+ },
+ {
+  "group": "E_67",
+  "question": "Do you have bouts of choking or shortness of breath that wake you up at night?",
+  "count": 2222
+ },
+ {
+  "group": "E_38",
+  "question": "Do you have pain or weakness in your jaw?",
+  "count": 1992
+ },
+ {
+  "group": "E_206",
+  "question": "Do you have painful mouth ulcers or sores?",
+  "count": 1861
+ },
+ {
+  "group": "E_75",
+  "question": "Do you feel like you are (or were) choking or suffocating?",
+  "count": 1743
+ },
+ {
+  "group": "E_33",
+  "question": "Do you have pain that improves when you lean forward?",
+  "count": 1707
+ },
+ {
+  "group": "E_145",
+  "question": "Do you have very abundant or very long menstruation periods?",
+  "count": 1654
+ },
+ {
+  "group": "E_90",
+  "question": "Do your symptoms of muscle weakness increase with fatigue and/or stress?",
+  "count": 1437
+ },
+ {
+  "group": "E_112",
+  "question": "Do you wheeze while inhaling or is your breathing noisy after coughing spells?",
+  "count": 1430
+ },
+ {
+  "group": "E_64",
+  "question": "Do you feel out of breath with minimal physical effort?",
+  "count": 1367
+ },
+ {
+  "group": "E_216",
+  "question": "Do you have pain that is increased with movement?",
+  "count": 1204
+ },
+ {
+  "group": "E_174",
+  "question": "Have you been unintentionally losing weight or have you lost your appetite?",
+  "count": 1020
+ },
+ {
+  "group": "E_202",
+  "question": "Does the person have a whooping cough?",
+  "count": 454
+ },
+ {
+  "group": "E_178",
+  "question": "Have you noticed any unusual bleeding or bruising related to your consultation today?",
+  "count": 104
+ },
+ {
+  "group": "E_39",
+  "question": "Have you felt confused or disorientated lately?",
+  "count": 77
+ },
+ {
+  "group": "E_23",
+  "question": "Do you ever temporarily stop breathing while you\u2019re asleep?",
+  "count": 30
+ },
+ {
+  "group": "E_32",
+  "question": "Do you have a decrease in appetite?",
+  "count": 23
+ }
+]

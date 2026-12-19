@@ -1,0 +1,615 @@
+{
+ "run": "xgb",
+ "arch": "xgboost",
+ "params": 14357,
+ "temperature": 0.880479633808136,
+ "validation": {
+  "partial": {
+   "raw": {
+    "top1": 0.9063,
+    "top3": 0.9667333333333333,
+    "top5": 0.9821333333333333,
+    "nll": 0.26347655057907104,
+    "ece": 0.004750251461938026
+   },
+   "calibrated": {
+    "top1": 0.9063,
+    "top3": 0.9667333333333333,
+    "top5": 0.9821333333333333,
+    "nll": 0.26112326979637146,
+    "ece": 0.008076173568889459
+   }
+  },
+  "initial": {
+   "raw": {
+    "top1": 0.3646333333333333,
+    "top3": 0.5977666666666667,
+    "top5": 0.7218666666666667,
+    "nll": 1.9228594303131104,
+    "ece": 0.027967767844100797
+   },
+   "calibrated": {
+    "top1": 0.3646333333333333,
+    "top3": 0.5977666666666667,
+    "top5": 0.7218666666666667,
+    "nll": 1.9280078411102295,
+    "ece": 0.05075891951421896
+   }
+  },
+  "full": {
+   "raw": {
+    "top1": 0.9971,
+    "top3": 1.0,
+    "top5": 1.0,
+    "nll": 0.010207358747720718,
+    "ece": 0.0012653198222319184
+   },
+   "calibrated": {
+    "top1": 0.9971,
+    "top3": 1.0,
+    "top5": 1.0,
+    "nll": 0.010791762731969357,
+    "ece": 0.0016275850037733215
+   }
+  }
+ },
+ "history": [],
+ "output": "probabilities",
+ "trees": 14357,
+ "inputs": 1119,
+ "features": 903,
+ "groups": 212,
+ "classes": 49,
+ "comparison": {
+  "naive_bayes": {
+   "full": {
+    "top1": 0.9919,
+    "top3": 0.99995,
+    "top5": 1.0,
+    "nll": 0.02036342239704964,
+    "ece": 0.001265919584624467
+   },
+   "initial": {
+    "top1": 0.3336,
+    "top3": 0.5743,
+    "top5": 0.6861,
+    "nll": 1.9604944267807547,
+    "ece": 0.02146449046023377
+   },
+   "partial": {
+    "top1": 0.8412,
+    "top3": 0.9418,
+    "top5": 0.96305,
+    "nll": 0.40092661356076137,
+    "ece": 0.011377622528173035
+   },
+   "latency_ms": 0.05710800061933696,
+   "agent": {
+    "top1": 0.955,
+    "top3": 0.995,
+    "top5": 0.996,
+    "mean_questions": 5.5775,
+    "median_questions": 4.0,
+    "ece": 0.006605233648806207,
+    "mean_entropy": 0.15859141687026643,
+    "urgent_recall": 0.9816176470588235,
+    "missed_urgent_rate": 0.01838235294117647,
+    "over_triage_rate": 0.04945054945054945,
+    "refer_rate": 0.002,
+    "top1_when_not_referred": 0.9559118236472945,
+    "stop_reasons": {
+     "budget": 6,
+     "confident": 1585,
+     "no_gain": 409
+    }
+   }
+  },
+  "logreg": {
+   "full": {
+    "top1": 0.99595,
+    "top3": 1.0,
+    "top5": 1.0,
+    "nll": 0.010608264245092869,
+    "ece": 0.0014214367002248975
+   },
+   "initial": {
+    "top1": 0.37025,
+    "top3": 0.59905,
+    "top5": 0.72,
+    "nll": 2.0558900833129883,
+    "ece": 0.09552857235781849
+   },
+   "partial": {
+    "top1": 0.89415,
+    "top3": 0.95695,
+    "top5": 0.974,
+    "nll": 0.31879088282585144,
+    "ece": 0.009253965584188688
+   },
+   "latency_ms": 0.2932939992751926,
+   "agent": {
+    "top1": 0.9605,
+    "top3": 0.9865,
+    "top5": 0.9905,
+    "mean_questions": 3.6845,
+    "median_questions": 3.0,
+    "ece": 0.013216980640407772,
+    "mean_entropy": 0.1562215294270881,
+    "urgent_recall": 0.96875,
+    "missed_urgent_rate": 0.03125,
+    "over_triage_rate": 0.05425824175824176,
+    "refer_rate": 0.007,
+    "top1_when_not_referred": 0.9672708962739174,
+    "stop_reasons": {
+     "budget": 18,
+     "confident": 1411,
+     "no_gain": 571
+    }
+   }
+  },
+  "rf": {
+   "full": {
+    "top1": 0.9941,
+    "top3": 1.0,
+    "top5": 1.0,
+    "nll": 0.06296904153540864,
+    "ece": 0.047470713031592976
+   },
+   "initial": {
+    "top1": 0.3524,
+    "top3": 0.58785,
+    "top5": 0.70595,
+    "nll": 1.9844940304496281,
+    "ece": 0.03628966318550277
+   },
+   "partial": {
+    "top1": 0.88715,
+    "top3": 0.95715,
+    "top5": 0.97335,
+    "nll": 0.47147800432142833,
+    "ece": 0.13630615124982448
+   },
+   "latency_ms": 60.80851599923335,
+   "agent": {
+    "top1": 0.9825,
+    "top3": 0.996,
+    "top5": 0.9975,
+    "mean_questions": 8.126,
+    "median_questions": 4.0,
+    "ece": 0.103287813751693,
+    "mean_entropy": 0.4730501427050252,
+    "urgent_recall": 0.9981617647058824,
+    "missed_urgent_rate": 0.001838235294117647,
+    "over_triage_rate": 0.06799450549450549,
+    "refer_rate": 0.025,
+    "top1_when_not_referred": 0.9948717948717949,
+    "stop_reasons": {
+     "budget": 189,
+     "confident": 1691,
+     "no_gain": 120
+    }
+   }
+  },
+  "xgb": {
+   "full": {
+    "top1": 0.9971,
+    "top3": 1.0,
+    "top5": 1.0,
+    "nll": 0.009187029632378224,
+    "ece": 0.0011099476305706235
+   },
+   "initial": {
+    "top1": 0.36425,
+    "top3": 0.593,
+    "top5": 0.717,
+    "nll": 1.9308939100770608,
+    "ece": 0.024396988080166833
+   },
+   "partial": {
+    "top1": 0.90215,
+    "top3": 0.96535,
+    "top5": 0.98015,
+    "nll": 0.2750548169197596,
+    "ece": 0.005474170670689727
+   },
+   "latency_ms": 50.418956000357866,
+   "agent": {
+    "top1": 0.9865,
+    "top3": 0.9985,
+    "top5": 0.999,
+    "mean_questions": 3.0525,
+    "median_questions": 3.0,
+    "ece": 0.009133115004490298,
+    "mean_entropy": 0.12850263979578824,
+    "urgent_recall": 0.9963235294117647,
+    "missed_urgent_rate": 0.003676470588235294,
+    "over_triage_rate": 0.04945054945054945,
+    "refer_rate": 0.001,
+    "top1_when_not_referred": 0.9874874874874875,
+    "stop_reasons": {
+     "budget": 2,
+     "confident": 1339,
+     "no_gain": 659
+    }
+   }
+  },
+  "lgbm": {
+   "full": {
+    "top1": 0.9948,
+    "top3": 0.99865,
+    "top5": 0.99865,
+    "nll": 0.03626887615842298,
+    "ece": 0.00299001152772867
+   },
+   "initial": {
+    "top1": 0.36365,
+    "top3": 0.59775,
+    "top5": 0.71895,
+    "nll": 2.0175574641654275,
+    "ece": 0.022927885644348944
+   },
+   "partial": {
+    "top1": 0.89,
+    "top3": 0.9571,
+    "top5": 0.97285,
+    "nll": 0.39054170367810337,
+    "ece": 0.018394387097558567
+   },
+   "latency_ms": 3.5686179995536804,
+   "agent": {
+    "top1": 0.984,
+    "top3": 0.995,
+    "top5": 0.997,
+    "mean_questions": 3.9195,
+    "median_questions": 3.0,
+    "ece": 0.020536614058762483,
+    "mean_entropy": 0.2328014405571808,
+    "urgent_recall": 0.9908088235294118,
+    "missed_urgent_rate": 0.009191176470588236,
+    "over_triage_rate": 0.0521978021978022,
+    "refer_rate": 0.003,
+    "top1_when_not_referred": 0.9869608826479438,
+    "stop_reasons": {
+     "budget": 9,
+     "confident": 1839,
+     "no_gain": 152
+    }
+   }
+  },
+  "mlp": {
+   "full": {
+    "top1": 0.99585,
+    "top3": 1.0,
+    "top5": 1.0,
+    "nll": 0.012645588256418705,
+    "ece": 0.003649538740515751
+   },
+   "initial": {
+    "top1": 0.36535,
+    "top3": 0.5975,
+    "top5": 0.71815,
+    "nll": 1.9540926218032837,
+    "ece": 0.06242614059001208
+   },
+   "partial": {
+    "top1": 0.90855,
+    "top3": 0.96865,
+    "top5": 0.9821,
+    "nll": 0.2514330744743347,
+    "ece": 0.008916013206541508
+   },
+   "latency_ms": 1.6845200001262128,
+   "agent": {
+    "top1": 0.976,
+    "top3": 0.997,
+    "top5": 0.9985,
+    "mean_questions": 2.336,
+    "median_questions": 2.0,
+    "ece": 0.010337300457820503,
+    "mean_entropy": 0.06821249928871792,
+    "urgent_recall": 0.9852941176470589,
+    "missed_urgent_rate": 0.014705882352941176,
+    "over_triage_rate": 0.03502747252747253,
+    "refer_rate": 0.0,
+    "top1_when_not_referred": 0.976,
+    "stop_reasons": {
+     "confident": 813,
+     "no_gain": 1187
+    }
+   }
+  },
+  "transformer": {
+   "full": {
+    "top1": 0.99605,
+    "top3": 1.0,
+    "top5": 1.0,
+    "nll": 0.011835931800305843,
+    "ece": 0.0028848544389009686
+   },
+   "initial": {
+    "top1": 0.36105,
+    "top3": 0.59355,
+    "top5": 0.7133,
+    "nll": 1.9596161842346191,
+    "ece": 0.07063834211453797
+   },
+   "partial": {
+    "top1": 0.90335,
+    "top3": 0.964,
+    "top5": 0.97865,
+    "nll": 0.26670777797698975,
+    "ece": 0.009725724694877872
+   },
+   "latency_ms": 4.414099999703467,
+   "agent": {
+    "top1": 0.979,
+    "top3": 0.996,
+    "top5": 0.9975,
+    "mean_questions": 2.63,
+    "median_questions": 2.0,
+    "ece": 0.007162559565068951,
+    "mean_entropy": 0.08817593885434409,
+    "urgent_recall": 0.9889705882352942,
+    "missed_urgent_rate": 0.011029411764705883,
+    "over_triage_rate": 0.03777472527472527,
+    "refer_rate": 0.0005,
+    "top1_when_not_referred": 0.9794897448724362,
+    "stop_reasons": {
+     "budget": 1,
+     "confident": 923,
+     "no_gain": 1076
+    }
+   }
+  }
+ },
+ "urgent_threshold": 0.35,
+ "critical_threshold": 0.2,
+ "conditions": [
+  {
+   "name": "Acute COPD exacerbation / infection",
+   "icd10": "j44.1",
+   "severity": 3
+  },
+  {
+   "name": "Acute dystonic reactions",
+   "icd10": "G24.02",
+   "severity": 2
+  },
+  {
+   "name": "Acute laryngitis",
+   "icd10": "J04.0",
+   "severity": 4
+  },
+  {
+   "name": "Acute otitis media",
+   "icd10": "H66.90",
+   "severity": 4
+  },
+  {
+   "name": "Acute pulmonary edema",
+   "icd10": "J81.0",
+   "severity": 1
+  },
+  {
+   "name": "Acute rhinosinusitis",
+   "icd10": "j01",
+   "severity": 4
+  },
+  {
+   "name": "Allergic sinusitis",
+   "icd10": "J30",
+   "severity": 4
+  },
+  {
+   "name": "Anaphylaxis",
+   "icd10": "T78.0",
+   "severity": 1
+  },
+  {
+   "name": "Anemia",
+   "icd10": "D64.9",
+   "severity": 4
+  },
+  {
+   "name": "Atrial fibrillation",
+   "icd10": "I48.91",
+   "severity": 3
+  },
+  {
+   "name": "Boerhaave",
+   "icd10": "K22.3",
+   "severity": 2
+  },
+  {
+   "name": "Bronchiectasis",
+   "icd10": "J47",
+   "severity": 3
+  },
+  {
+   "name": "Bronchiolitis",
+   "icd10": "j21",
+   "severity": 3
+  },
+  {
+   "name": "Bronchitis",
+   "icd10": "j40",
+   "severity": 4
+  },
+  {
+   "name": "Bronchospasm / acute asthma exacerbation",
+   "icd10": "J45",
+   "severity": 3
+  },
+  {
+   "name": "Chagas",
+   "icd10": "B57",
+   "severity": 3
+  },
+  {
+   "name": "Chronic rhinosinusitis",
+   "icd10": "j32",
+   "severity": 5
+  },
+  {
+   "name": "Cluster headache",
+   "icd10": "g44.009",
+   "severity": 3
+  },
+  {
+   "name": "Croup",
+   "icd10": "J05.0",
+   "severity": 2
+  },
+  {
+   "name": "Ebola",
+   "icd10": "a98.4",
+   "severity": 1
+  },
+  {
+   "name": "Epiglottitis",
+   "icd10": "J05.1",
+   "severity": 2
+  },
+  {
+   "name": "GERD",
+   "icd10": "K21",
+   "severity": 3
+  },
+  {
+   "name": "Guillain-Barr\u00e9 syndrome",
+   "icd10": "G61.0",
+   "severity": 2
+  },
+  {
+   "name": "HIV (initial infection)",
+   "icd10": "B20",
+   "severity": 3
+  },
+  {
+   "name": "Influenza",
+   "icd10": "j11.1",
+   "severity": 3
+  },
+  {
+   "name": "Inguinal hernia",
+   "icd10": "K40",
+   "severity": 3
+  },
+  {
+   "name": "Larygospasm",
+   "icd10": "J38.5",
+   "severity": 1
+  },
+  {
+   "name": "Localized edema",
+   "icd10": "R60.0",
+   "severity": 4
+  },
+  {
+   "name": "Myasthenia gravis",
+   "icd10": "G70.0",
+   "severity": 3
+  },
+  {
+   "name": "Myocarditis",
+   "icd10": "I51.4",
+   "severity": 2
+  },
+  {
+   "name": "PSVT",
+   "icd10": "I47.1",
+   "severity": 2
+  },
+  {
+   "name": "Pancreatic neoplasm",
+   "icd10": "c25",
+   "severity": 3
+  },
+  {
+   "name": "Panic attack",
+   "icd10": "f41",
+   "severity": 5
+  },
+  {
+   "name": "Pericarditis",
+   "icd10": "I30",
+   "severity": 4
+  },
+  {
+   "name": "Pneumonia",
+   "icd10": "j17, j18",
+   "severity": 3
+  },
+  {
+   "name": "Possible NSTEMI / STEMI",
+   "icd10": "I21",
+   "severity": 1
+  },
+  {
+   "name": "Pulmonary embolism",
+   "icd10": "i26",
+   "severity": 2
+  },
+  {
+   "name": "Pulmonary neoplasm",
+   "icd10": "c34",
+   "severity": 3
+  },
+  {
+   "name": "SLE",
+   "icd10": "M32",
+   "severity": 4
+  },
+  {
+   "name": "Sarcoidosis",
+   "icd10": "d86",
+   "severity": 4
+  },
+  {
+   "name": "Scombroid food poisoning",
+   "icd10": "T61.1",
+   "severity": 2
+  },
+  {
+   "name": "Spontaneous pneumothorax",
+   "icd10": "J93",
+   "severity": 2
+  },
+  {
+   "name": "Spontaneous rib fracture",
+   "icd10": "S22.9",
+   "severity": 3
+  },
+  {
+   "name": "Stable angina",
+   "icd10": "I20.9",
+   "severity": 2
+  },
+  {
+   "name": "Tuberculosis",
+   "icd10": "a15",
+   "severity": 3
+  },
+  {
+   "name": "URTI",
+   "icd10": "j06.9",
+   "severity": 5
+  },
+  {
+   "name": "Unstable angina",
+   "icd10": "I20.0",
+   "severity": 2
+  },
+  {
+   "name": "Viral pharyngitis",
+   "icd10": "J02.9",
+   "severity": 4
+  },
+  {
+   "name": "Whooping cough",
+   "icd10": "A37",
+   "severity": 4
+  }
+ ],
+ "dataset": "DDXPlus (Fansi Tchango et al., NeurIPS 2022 Datasets and Benchmarks), CC-BY 4.0"
+}

@@ -1,0 +1,29 @@
+# docker compose up --build   ->  http://localhost:8080
+# Uses a local MongoDB container. To use Atlas instead, set MONGODB_URI in .env and remove `mongo`.
+services:
+  mongo:
+    image: mongo:7
+    volumes: [mongo-data:/data/db]
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.runCommand({ ping: 1 })"]
+      interval: 10s
+      retries: 5
+
+  api:
+    build: { context: ., dockerfile: backend/Dockerfile }
+    env_file: .env
+    environment:
+      APP_ENV: production
+      MONGODB_URI: ${COMPOSE_MONGODB_URI:-mongodb://mongo:27017}
+      CORS_ORIGINS: http://localhost:8080
+      PUBLIC_APP_URL: http://localhost:8080
+    depends_on:
+      mongo: { condition: service_healthy }
+
+  web:
+    build: { context: ., dockerfile: frontend/Dockerfile }
+    ports: ["8080:80"]
+    depends_on: [api]
+
+volumes:
+  mongo-data:

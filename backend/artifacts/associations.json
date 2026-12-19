@@ -1,0 +1,2045 @@
+{
+ "Acute COPD exacerbation / infection": [
+  {
+   "feature": "E_72",
+   "text": "Have you had one or several flare ups of chronic obstructive pulmonary disease (COPD) in the past year?",
+   "p": 0.726
+  },
+  {
+   "feature": "E_125",
+   "text": "Have you ever been diagnosed with gastroesophageal reflux?",
+   "p": 0.867
+  },
+  {
+   "feature": "E_200",
+   "text": "Do you work in the mining sector?",
+   "p": 0.633
+  },
+  {
+   "feature": "E_214",
+   "text": "Have you noticed a wheezing sound when you exhale?",
+   "p": 0.905
+  },
+  {
+   "feature": "E_199",
+   "text": "Do you work in construction?",
+   "p": 0.562
+  },
+  {
+   "feature": "E_31",
+   "text": "Do you have severe Chronic Obstructive Pulmonary Disease (COPD)?",
+   "p": 0.666
+  },
+  {
+   "feature": "E_123",
+   "text": "Do you have a chronic obstructive pulmonary disease (COPD)?",
+   "p": 0.826
+  },
+  {
+   "feature": "E_198",
+   "text": "Do you work in agriculture?",
+   "p": 0.584
+  }
+ ],
+ "Acute dystonic reactions": [
+  {
+   "feature": "E_15",
+   "text": "Have you started or taken any antipsychotic medication within the last 7 days?",
+   "p": 0.707
+  },
+  {
+   "feature": "E_147",
+   "text": "Have you been treated in hospital recently for nausea, agitation, intoxication or aggressive behavior and received medication via an intravenous or intramuscular route?",
+   "p": 0.705
+  },
+  {
+   "feature": "E_193",
+   "text": "Do you have annoying muscle spasms in your face, neck or any other part of your body?",
+   "p": 0.666
+  },
+  {
+   "feature": "E_168",
+   "text": "Do you have trouble keeping your tongue in your mouth?",
+   "p": 0.661
+  },
+  {
+   "feature": "E_192",
+   "text": "Do you feel that muscle spasms or soreness in your neck are keeping you from turning your head to one side?",
+   "p": 0.66
+  },
+  {
+   "feature": "E_205",
+   "text": "Do you suddenly have difficulty or an inability to open your mouth or have jaw pain when opening it?",
+   "p": 0.66
+  },
+  {
+   "feature": "E_128",
+   "text": "Have you ever felt like you were suffocating for a very short time associated with inability to breathe or speak?",
+   "p": 0.595
+  },
+  {
+   "feature": "E_180",
+   "text": "Are you unable to control the direction of your eyes?",
+   "p": 0.594
+  }
+ ],
+ "Acute laryngitis": [
+  {
+   "feature": "E_212",
+   "text": "Have you noticed that the tone of your voice has become deeper, softer or hoarse?",
+   "p": 0.861
+  },
+  {
+   "feature": "E_55_@_V_163",
+   "text": "Do you feel pain somewhere: under the jaw",
+   "p": 0.67
+  },
+  {
+   "feature": "E_116",
+   "text": "Have you had a cold in the last 2 weeks?",
+   "p": 0.665
+  },
+  {
+   "feature": "E_55_@_V_20",
+   "text": "Do you feel pain somewhere: tonsil(R)",
+   "p": 0.666
+  },
+  {
+   "feature": "E_55_@_V_21",
+   "text": "Do you feel pain somewhere: tonsil(L)",
+   "p": 0.665
+  },
+  {
+   "feature": "E_55_@_V_137",
+   "text": "Do you feel pain somewhere: palace",
+   "p": 0.664
+  },
+  {
+   "feature": "E_55_@_V_174",
+   "text": "Do you feel pain somewhere: trachea",
+   "p": 0.399
+  },
+  {
+   "feature": "E_54_@_V_181",
+   "text": "Characterize your pain: burning",
+   "p": 0.775
+  }
+ ],
+ "Acute otitis media": [
+  {
+   "feature": "E_55_@_V_129",
+   "text": "Do you feel pain somewhere: ear(R)",
+   "p": 0.798
+  },
+  {
+   "feature": "E_55_@_V_130",
+   "text": "Do you feel pain somewhere: ear(L)",
+   "p": 0.798
+  },
+  {
+   "feature": "E_114",
+   "text": "Are you more irritable or has your mood been very unstable recently?",
+   "p": 0.546
+  },
+  {
+   "feature": "E_1",
+   "text": "Are you currently being treated or have you recently been treated with an oral antibiotic for an ear infection?",
+   "p": 0.545
+  },
+  {
+   "feature": "E_209",
+   "text": "Are your vaccinations up to date?",
+   "p": 0.497
+  },
+  {
+   "feature": "E_54_@_V_192",
+   "text": "Characterize your pain: sharp",
+   "p": 0.748
+  },
+  {
+   "feature": "E_54_@_V_161",
+   "text": "Characterize your pain: sensitive",
+   "p": 0.815
+  },
+  {
+   "feature": "E_181",
+   "text": "Do you have nasal congestion or a clear runny nose?",
+   "p": 0.606
+  }
+ ],
+ "Acute pulmonary edema": [
+  {
+   "feature": "E_5",
+   "text": "Have you ever had fluid in your lungs?",
+   "p": 0.827
+  },
+  {
+   "feature": "E_8",
+   "text": "Do you currently undergo dialysis?",
+   "p": 0.748
+  },
+  {
+   "feature": "E_67",
+   "text": "Do you have bouts of choking or shortness of breath that wake you up at night?",
+   "p": 0.741
+  },
+  {
+   "feature": "E_152_@_V_172",
+   "text": "Where is the swelling located: tibia(R)",
+   "p": 0.672
+  },
+  {
+   "feature": "E_106",
+   "text": "Do you have heart failure?",
+   "p": 0.909
+  },
+  {
+   "feature": "E_151",
+   "text": "Do you have swelling in one or more areas of your body?",
+   "p": 0.999
+  },
+  {
+   "feature": "E_152_@_V_173",
+   "text": "Where is the swelling located: tibia(L)",
+   "p": 0.579
+  },
+  {
+   "feature": "E_152_@_V_119",
+   "text": "Where is the swelling located: calf(R)",
+   "p": 0.67
+  }
+ ],
+ "Acute rhinosinusitis": [
+  {
+   "feature": "E_120",
+   "text": "Do you have polyps in your nose?",
+   "p": 0.912
+  },
+  {
+   "feature": "E_182",
+   "text": "Do you have greenish or yellowish nasal discharge?",
+   "p": 0.813
+  },
+  {
+   "feature": "E_57_@_V_89",
+   "text": "Does the pain radiate to another location: forehead",
+   "p": 0.751
+  },
+  {
+   "feature": "E_57_@_V_167",
+   "text": "Does the pain radiate to another location: temple(L)",
+   "p": 0.746
+  },
+  {
+   "feature": "E_57_@_V_166",
+   "text": "Does the pain radiate to another location: temple(R)",
+   "p": 0.745
+  },
+  {
+   "feature": "E_57_@_V_25",
+   "text": "Does the pain radiate to another location: back of head",
+   "p": 0.742
+  },
+  {
+   "feature": "E_57_@_V_122",
+   "text": "Does the pain radiate to another location: nose",
+   "p": 0.74
+  },
+  {
+   "feature": "E_55_@_V_122",
+   "text": "Do you feel pain somewhere: nose",
+   "p": 0.744
+  }
+ ],
+ "Allergic sinusitis": [
+  {
+   "feature": "E_169",
+   "text": "Is your nose or the back of your throat itchy?",
+   "p": 0.826
+  },
+  {
+   "feature": "E_170",
+   "text": "Do you have severe itching in one or both eyes?",
+   "p": 0.729
+  },
+  {
+   "feature": "E_86",
+   "text": "Do you have any close family members who suffer from allergies (any type), hay fever or eczema?",
+   "p": 0.693
+  },
+  {
+   "feature": "E_207",
+   "text": "Do you live in in a big city?",
+   "p": 0.625
+  },
+  {
+   "feature": "E_226",
+   "text": "Are you more likely to develop common allergies than the general population?",
+   "p": 0.718
+  },
+  {
+   "feature": "E_87",
+   "text": "Do you have any family members who have asthma?",
+   "p": 0.518
+  },
+  {
+   "feature": "E_124",
+   "text": "Do you have asthma or have you ever had to use a bronchodilator in the past?",
+   "p": 0.761
+  },
+  {
+   "feature": "E_181",
+   "text": "Do you have nasal congestion or a clear runny nose?",
+   "p": 0.879
+  }
+ ],
+ "Anaphylaxis": [
+  {
+   "feature": "E_12",
+   "text": "Do you have a known severe food allergy?",
+   "p": 0.805
+  },
+  {
+   "feature": "E_42",
+   "text": "Have you been in contact with or ate something that you have an allergy to?",
+   "p": 0.771
+  },
+  {
+   "feature": "E_152_@_V_89",
+   "text": "Where is the swelling located: forehead",
+   "p": 0.717
+  },
+  {
+   "feature": "E_152_@_V_122",
+   "text": "Where is the swelling located: nose",
+   "p": 0.717
+  },
+  {
+   "feature": "E_152_@_V_108",
+   "text": "Where is the swelling located: cheek(R)",
+   "p": 0.717
+  },
+  {
+   "feature": "E_152_@_V_109",
+   "text": "Where is the swelling located: cheek(L)",
+   "p": 0.714
+  },
+  {
+   "feature": "E_130_@_V_156",
+   "text": "What color is the rash: pink",
+   "p": 1.0
+  },
+  {
+   "feature": "E_133_@_V_31",
+   "text": "Where is the affected region located: biceps(L)",
+   "p": 0.75
+  }
+ ],
+ "Anemia": [
+  {
+   "feature": "E_146",
+   "text": "Are you taking any new oral anticoagulants ((NOACs)?",
+   "p": 0.799
+  },
+  {
+   "feature": "E_24",
+   "text": "Have you ever had a diagnosis of anemia?",
+   "p": 0.777
+  },
+  {
+   "feature": "E_113",
+   "text": "Do you have chronic kidney failure?",
+   "p": 0.752
+  },
+  {
+   "feature": "E_7",
+   "text": "Do you have a poor diet?",
+   "p": 0.749
+  },
+  {
+   "feature": "E_26",
+   "text": "Do you have any family members who have been diagnosed with anemia?",
+   "p": 0.712
+  },
+  {
+   "feature": "E_208",
+   "text": "Is your BMI less than 18.5, or are you underweight?",
+   "p": 0.776
+  },
+  {
+   "feature": "E_154",
+   "text": "Is your skin much paler than usual?",
+   "p": 0.601
+  },
+  {
+   "feature": "E_179",
+   "text": "Have you noticed light red blood or blood clots in your stool?",
+   "p": 0.6
+  }
+ ],
+ "Atrial fibrillation": [
+  {
+   "feature": "E_164",
+   "text": "Do you feel your heart is beating very irregularly or in a disorganized pattern?",
+   "p": 0.763
+  },
+  {
+   "feature": "E_19",
+   "text": "Have you been diagnosed with hyperthyroidism?",
+   "p": 0.712
+  },
+  {
+   "feature": "E_139",
+   "text": "Do you have a known heart defect?",
+   "p": 0.666
+  },
+  {
+   "feature": "E_31",
+   "text": "Do you have severe Chronic Obstructive Pulmonary Disease (COPD)?",
+   "p": 0.746
+  },
+  {
+   "feature": "E_22",
+   "text": "Do you have a known issue with one of your heart valves?",
+   "p": 0.766
+  },
+  {
+   "feature": "E_76",
+   "text": "Do you feel slightly dizzy or lightheaded?",
+   "p": 0.692
+  },
+  {
+   "feature": "E_104",
+   "text": "Do you have high blood pressure or do you take medications to treat high blood pressure?",
+   "p": 0.739
+  },
+  {
+   "feature": "E_155",
+   "text": "Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations?",
+   "p": 0.732
+  }
+ ],
+ "Boerhaave": [
+  {
+   "feature": "E_211",
+   "text": "Have you vomited several times or have you made several efforts to vomit?",
+   "p": 0.804
+  },
+  {
+   "feature": "E_54_@_V_71",
+   "text": "Characterize your pain: heartbreaking",
+   "p": 0.751
+  },
+  {
+   "feature": "E_210",
+   "text": "Have you recently thrown up blood or something resembling coffee beans?",
+   "p": 0.719
+  },
+  {
+   "feature": "E_57_@_V_128",
+   "text": "Does the pain radiate to another location: scapula(L)",
+   "p": 0.756
+  },
+  {
+   "feature": "E_54_@_V_191",
+   "text": "Characterize your pain: violent",
+   "p": 0.749
+  },
+  {
+   "feature": "E_57_@_V_127",
+   "text": "Does the pain radiate to another location: scapula(R)",
+   "p": 0.751
+  },
+  {
+   "feature": "E_54_@_V_193",
+   "text": "Characterize your pain: sickening",
+   "p": 0.758
+  },
+  {
+   "feature": "E_54_@_V_112",
+   "text": "Characterize your pain: haunting",
+   "p": 0.757
+  }
+ ],
+ "Bronchiectasis": [
+  {
+   "feature": "E_18",
+   "text": "Do you have cystic fibrosis?",
+   "p": 0.797
+  },
+  {
+   "feature": "E_20",
+   "text": "Do you have Rheumatoid Arthritis?",
+   "p": 0.679
+  },
+  {
+   "feature": "E_47",
+   "text": "Do you suffer from Crohn’s disease or ulcerative colitis (UC)?",
+   "p": 0.673
+  },
+  {
+   "feature": "E_77",
+   "text": "Do you have a cough that produces colored or more abundant sputum than usual?",
+   "p": 0.852
+  },
+  {
+   "feature": "E_227",
+   "text": "Are you immunosuppressed?",
+   "p": 0.714
+  },
+  {
+   "feature": "E_118",
+   "text": "Have you ever had pneumonia?",
+   "p": 0.637
+  },
+  {
+   "feature": "E_123",
+   "text": "Do you have a chronic obstructive pulmonary disease (COPD)?",
+   "p": 0.66
+  },
+  {
+   "feature": "E_45",
+   "text": "Have you been coughing up blood?",
+   "p": 0.589
+  }
+ ],
+ "Bronchiolitis": [
+  {
+   "feature": "E_32",
+   "text": "Do you have a decrease in appetite?",
+   "p": 0.579
+  },
+  {
+   "feature": "E_183",
+   "text": "Do you live in a rural area?",
+   "p": 0.567
+  },
+  {
+   "feature": "E_142",
+   "text": "Does your mother suffer from asthma?",
+   "p": 0.563
+  },
+  {
+   "feature": "E_195",
+   "text": "Do you live in the suburbs?",
+   "p": 0.552
+  },
+  {
+   "feature": "E_23",
+   "text": "Do you ever temporarily stop breathing while you’re asleep?",
+   "p": 0.552
+  },
+  {
+   "feature": "E_214",
+   "text": "Have you noticed a wheezing sound when you exhale?",
+   "p": 0.72
+  },
+  {
+   "feature": "E_181",
+   "text": "Do you have nasal congestion or a clear runny nose?",
+   "p": 1.0
+  },
+  {
+   "feature": "E_91",
+   "text": "Do you have a fever (either felt or measured with a thermometer)?",
+   "p": 0.992
+  }
+ ],
+ "Bronchitis": [
+  {
+   "feature": "E_123",
+   "text": "Do you have a chronic obstructive pulmonary disease (COPD)?",
+   "p": 0.786
+  },
+  {
+   "feature": "E_219",
+   "text": "Are your symptoms more prominent at night?",
+   "p": 0.572
+  },
+  {
+   "feature": "E_77",
+   "text": "Do you have a cough that produces colored or more abundant sputum than usual?",
+   "p": 0.783
+  },
+  {
+   "feature": "E_54_@_V_181",
+   "text": "Characterize your pain: burning",
+   "p": 0.745
+  },
+  {
+   "feature": "E_214",
+   "text": "Have you noticed a wheezing sound when you exhale?",
+   "p": 0.543
+  },
+  {
+   "feature": "E_201",
+   "text": "Do you have a cough?",
+   "p": 0.872
+  },
+  {
+   "feature": "E_209",
+   "text": "Are your vaccinations up to date?",
+   "p": 0.428
+  },
+  {
+   "feature": "E_55_@_V_171",
+   "text": "Do you feel pain somewhere: posterior chest wall(L)",
+   "p": 0.439
+  }
+ ],
+ "Bronchospasm / acute asthma exacerbation": [
+  {
+   "feature": "E_46",
+   "text": "Have you had 2 or more asthma attacks in the past year?",
+   "p": 0.775
+  },
+  {
+   "feature": "E_119",
+   "text": "Have you been diagnosed with chronic sinusitis?",
+   "p": 0.74
+  },
+  {
+   "feature": "E_101",
+   "text": "Have you been hospitalized for an asthma attack in the past year?",
+   "p": 0.718
+  },
+  {
+   "feature": "E_214",
+   "text": "Have you noticed a wheezing sound when you exhale?",
+   "p": 0.865
+  },
+  {
+   "feature": "E_87",
+   "text": "Do you have any family members who have asthma?",
+   "p": 0.663
+  },
+  {
+   "feature": "E_116",
+   "text": "Have you had a cold in the last 2 weeks?",
+   "p": 0.782
+  },
+  {
+   "feature": "E_124",
+   "text": "Do you have asthma or have you ever had to use a bronchodilator in the past?",
+   "p": 0.973
+  },
+  {
+   "feature": "E_207",
+   "text": "Do you live in in a big city?",
+   "p": 0.58
+  }
+ ],
+ "Chagas": [
+  {
+   "feature": "E_174",
+   "text": "Have you been unintentionally losing weight or have you lost your appetite?",
+   "p": 0.559
+  },
+  {
+   "feature": "E_55_@_V_38",
+   "text": "Do you feel pain somewhere: cervical spine",
+   "p": 0.586
+  },
+  {
+   "feature": "E_54_@_V_184",
+   "text": "Characterize your pain: a pulse",
+   "p": 0.599
+  },
+  {
+   "feature": "E_175",
+   "text": "Have you noticed any new fatigue, generalized and vague discomfort, diffuse (widespread) muscle aches or a change in your general well-being related to your consultation today?",
+   "p": 0.641
+  },
+  {
+   "feature": "E_55_@_V_26",
+   "text": "Do you feel pain somewhere: back of the neck",
+   "p": 0.601
+  },
+  {
+   "feature": "E_9",
+   "text": "Do you have swollen or painful lymph nodes?",
+   "p": 0.531
+  },
+  {
+   "feature": "E_51",
+   "text": "Have you had diarrhea or an increase in stool frequency?",
+   "p": 0.574
+  },
+  {
+   "feature": "E_55_@_V_25",
+   "text": "Do you feel pain somewhere: back of head",
+   "p": 0.599
+  }
+ ],
+ "Chronic rhinosinusitis": [
+  {
+   "feature": "E_120",
+   "text": "Do you have polyps in your nose?",
+   "p": 0.909
+  },
+  {
+   "feature": "E_103",
+   "text": "Have you lost your sense of smell?",
+   "p": 0.841
+  },
+  {
+   "feature": "E_55_@_V_122",
+   "text": "Do you feel pain somewhere: nose",
+   "p": 0.742
+  },
+  {
+   "feature": "E_55_@_V_32",
+   "text": "Do you feel pain somewhere: mouth",
+   "p": 0.739
+  },
+  {
+   "feature": "E_121",
+   "text": "Do you have a deviated nasal septum?",
+   "p": 0.683
+  },
+  {
+   "feature": "E_182",
+   "text": "Do you have greenish or yellowish nasal discharge?",
+   "p": 0.666
+  },
+  {
+   "feature": "E_57_@_V_122",
+   "text": "Does the pain radiate to another location: nose",
+   "p": 0.642
+  },
+  {
+   "feature": "E_57_@_V_25",
+   "text": "Does the pain radiate to another location: back of head",
+   "p": 0.639
+  }
+ ],
+ "Cluster headache": [
+  {
+   "feature": "E_25",
+   "text": "Have any of your family members been diagnosed with cluster headaches?",
+   "p": 0.83
+  },
+  {
+   "feature": "E_184",
+   "text": "Do you take medication that dilates your blood vessels?",
+   "p": 0.75
+  },
+  {
+   "feature": "E_55_@_V_126",
+   "text": "Do you feel pain somewhere: eye(L)",
+   "p": 0.762
+  },
+  {
+   "feature": "E_55_@_V_125",
+   "text": "Do you feel pain somewhere: eye(R)",
+   "p": 0.763
+  },
+  {
+   "feature": "E_127",
+   "text": "Do you feel that your eyes produce excessive tears?",
+   "p": 0.605
+  },
+  {
+   "feature": "E_54_@_V_191",
+   "text": "Characterize your pain: violent",
+   "p": 0.759
+  },
+  {
+   "feature": "E_54_@_V_112",
+   "text": "Characterize your pain: haunting",
+   "p": 0.763
+  },
+  {
+   "feature": "E_55_@_V_108",
+   "text": "Do you feel pain somewhere: cheek(R)",
+   "p": 0.761
+  }
+ ],
+ "Croup": [
+  {
+   "feature": "E_4",
+   "text": "Have you or any member of your family ever had croup?",
+   "p": 0.785
+  },
+  {
+   "feature": "E_202",
+   "text": "Does the person have a whooping cough?",
+   "p": 0.728
+  },
+  {
+   "feature": "E_190",
+   "text": "Have you noticed that you produce more saliva than usual?",
+   "p": 0.587
+  },
+  {
+   "feature": "E_194",
+   "text": "Have you noticed a high pitched sound when breathing in?",
+   "p": 0.721
+  },
+  {
+   "feature": "E_219",
+   "text": "Are your symptoms more prominent at night?",
+   "p": 0.639
+  },
+  {
+   "feature": "E_209",
+   "text": "Are your vaccinations up to date?",
+   "p": 0.52
+  },
+  {
+   "feature": "E_181",
+   "text": "Do you have nasal congestion or a clear runny nose?",
+   "p": 0.651
+  },
+  {
+   "feature": "E_91",
+   "text": "Do you have a fever (either felt or measured with a thermometer)?",
+   "p": 0.591
+  }
+ ],
+ "Ebola": [
+  {
+   "feature": "E_73",
+   "text": "In the last month, have you been in contact with anyone infected with the Ebola virus?",
+   "p": 0.908
+  },
+  {
+   "feature": "E_178",
+   "text": "Have you noticed any unusual bleeding or bruising related to your consultation today?",
+   "p": 0.905
+  },
+  {
+   "feature": "E_204_@_V_1",
+   "text": "Have you traveled out of the country in the last 4 weeks: West Africa",
+   "p": 1.0
+  },
+  {
+   "feature": "E_39",
+   "text": "Have you felt confused or disorientated lately?",
+   "p": 0.71
+  },
+  {
+   "feature": "E_41",
+   "text": "Have you been in contact with a person with similar symptoms in the past 2 weeks?",
+   "p": 0.825
+  },
+  {
+   "feature": "E_51",
+   "text": "Have you had diarrhea or an increase in stool frequency?",
+   "p": 0.591
+  },
+  {
+   "feature": "E_97",
+   "text": "Do you have a sore throat?",
+   "p": 0.652
+  },
+  {
+   "feature": "E_148",
+   "text": "Are you feeling nauseous or do you feel like vomiting?",
+   "p": 0.581
+  }
+ ],
+ "Epiglottitis": [
+  {
+   "feature": "E_190",
+   "text": "Have you noticed that you produce more saliva than usual?",
+   "p": 0.737
+  },
+  {
+   "feature": "E_33",
+   "text": "Do you have pain that improves when you lean forward?",
+   "p": 0.608
+  },
+  {
+   "feature": "E_65",
+   "text": "Do you have difficulty swallowing, or have a feeling of discomfort/blockage when swallowing?",
+   "p": 0.729
+  },
+  {
+   "feature": "E_212",
+   "text": "Have you noticed that the tone of your voice has become deeper, softer or hoarse?",
+   "p": 0.759
+  },
+  {
+   "feature": "E_194",
+   "text": "Have you noticed a high pitched sound when breathing in?",
+   "p": 0.778
+  },
+  {
+   "feature": "E_55_@_V_26",
+   "text": "Do you feel pain somewhere: back of the neck",
+   "p": 0.739
+  },
+  {
+   "feature": "E_55_@_V_20",
+   "text": "Do you feel pain somewhere: tonsil(R)",
+   "p": 0.784
+  },
+  {
+   "feature": "E_55_@_V_137",
+   "text": "Do you feel pain somewhere: palace",
+   "p": 0.78
+  }
+ ],
+ "GERD": [
+  {
+   "feature": "E_173",
+   "text": "Do you have a burning sensation that starts in your stomach then goes up into your throat, and can be associated with a bitter taste in your mouth?",
+   "p": 0.749
+  },
+  {
+   "feature": "E_215",
+   "text": "Do you have symptoms that get worse after eating?",
+   "p": 0.745
+  },
+  {
+   "feature": "E_57_@_V_29",
+   "text": "Does the pain radiate to another location: lower chest",
+   "p": 0.74
+  },
+  {
+   "feature": "E_57_@_V_101",
+   "text": "Does the pain radiate to another location: upper chest",
+   "p": 0.744
+  },
+  {
+   "feature": "E_98",
+   "text": "Do you have a hiatal hernia?",
+   "p": 0.684
+  },
+  {
+   "feature": "E_54_@_V_193",
+   "text": "Characterize your pain: sickening",
+   "p": 0.699
+  },
+  {
+   "feature": "E_217",
+   "text": "Are your symptoms worse when lying down and alleviated while sitting up?",
+   "p": 0.645
+  },
+  {
+   "feature": "E_54_@_V_112",
+   "text": "Characterize your pain: haunting",
+   "p": 0.596
+  }
+ ],
+ "Guillain-Barré syndrome": [
+  {
+   "feature": "E_83",
+   "text": "Have you noticed weakness in your facial muscles and/or eyes?",
+   "p": 0.662
+  },
+  {
+   "feature": "E_84",
+   "text": "Do you feel weakness in both arms and/or both legs?",
+   "p": 0.746
+  },
+  {
+   "feature": "E_93",
+   "text": "Do you have numbness, loss of sensation or tingling in the feet?",
+   "p": 0.611
+  },
+  {
+   "feature": "E_156",
+   "text": "Have you had weakness or paralysis on one side of the face, which may still be present or completely resolved?",
+   "p": 0.567
+  },
+  {
+   "feature": "E_157",
+   "text": "Have you recently had numbness, loss of sensation or tingling, in both arms and legs and around your mouth?",
+   "p": 0.694
+  },
+  {
+   "feature": "E_0",
+   "text": "Have you recently had a viral infection?",
+   "p": 0.691
+  },
+  {
+   "feature": "E_176",
+   "text": "Did you previously, or do you currently, have any weakness/paralysis in one or more of your limbs or in your face?",
+   "p": 0.59
+  },
+  {
+   "feature": "E_177",
+   "text": "Do you currently, or did you ever, have numbness, loss of sensitivity or tingling anywhere on your body?",
+   "p": 0.577
+  }
+ ],
+ "HIV (initial infection)": [
+  {
+   "feature": "E_130_@_V_138",
+   "text": "What color is the rash: pale",
+   "p": 1.0
+  },
+  {
+   "feature": "E_133_@_V_95",
+   "text": "Where is the affected region located: labia majora(R)",
+   "p": 0.766
+  },
+  {
+   "feature": "E_133_@_V_91",
+   "text": "Where is the affected region located: upper gum",
+   "p": 0.762
+  },
+  {
+   "feature": "E_133_@_V_96",
+   "text": "Where is the affected region located: labia majora(L)",
+   "p": 0.761
+  },
+  {
+   "feature": "E_133_@_V_90",
+   "text": "Where is the affected region located: lower gum",
+   "p": 0.761
+  },
+  {
+   "feature": "E_133_@_V_110",
+   "text": "Where is the affected region located: internal cheek(R)",
+   "p": 0.758
+  },
+  {
+   "feature": "E_189",
+   "text": "Have you had sexual intercourse with an HIV-positive partner in the past 12 months?",
+   "p": 0.719
+  },
+  {
+   "feature": "E_27",
+   "text": "Have you ever had a sexually transmitted infection?",
+   "p": 0.718
+  }
+ ],
+ "Influenza": [
+  {
+   "feature": "E_55_@_V_53",
+   "text": "Do you feel pain somewhere: side of the neck(R)",
+   "p": 0.678
+  },
+  {
+   "feature": "E_55_@_V_54",
+   "text": "Do you feel pain somewhere: side of the neck(L)",
+   "p": 0.583
+  },
+  {
+   "feature": "E_94",
+   "text": "Have you had chills or shivers?",
+   "p": 0.658
+  },
+  {
+   "feature": "E_130_@_V_156",
+   "text": "What color is the rash: pink",
+   "p": 0.865
+  },
+  {
+   "feature": "E_88",
+   "text": "Do you feel so tired that you are unable to do your usual activities or are you stuck in your bed all day long?",
+   "p": 0.778
+  },
+  {
+   "feature": "E_55_@_V_26",
+   "text": "Do you feel pain somewhere: back of the neck",
+   "p": 0.683
+  },
+  {
+   "feature": "E_135_@_V_12",
+   "text": "Is the lesion (or are the lesions) larger than 1cm: Y",
+   "p": 0.865
+  },
+  {
+   "feature": "E_55_@_V_25",
+   "text": "Do you feel pain somewhere: back of head",
+   "p": 0.683
+  }
+ ],
+ "Inguinal hernia": [
+  {
+   "feature": "E_133_@_V_87",
+   "text": "Where is the affected region located: iliac fossa(R)",
+   "p": 0.707
+  },
+  {
+   "feature": "E_133_@_V_88",
+   "text": "Where is the affected region located: iliac fossa(L)",
+   "p": 0.7
+  },
+  {
+   "feature": "E_130_@_V_138",
+   "text": "What color is the rash: pale",
+   "p": 0.905
+  },
+  {
+   "feature": "E_55_@_V_99",
+   "text": "Do you feel pain somewhere: hip(R)",
+   "p": 0.687
+  },
+  {
+   "feature": "E_55_@_V_100",
+   "text": "Do you feel pain somewhere: hip(L)",
+   "p": 0.685
+  },
+  {
+   "feature": "E_30",
+   "text": "Do you feel your abdomen is bloated or distended (swollen due to pressure from inside)?",
+   "p": 0.615
+  },
+  {
+   "feature": "E_221",
+   "text": "Are the symptoms or pain increased with coughing, with an effort like lifting a weight or from forcing a bowel movement?",
+   "p": 0.601
+  },
+  {
+   "feature": "E_160",
+   "text": "Were you born prematurely or did you suffer any complication at birth?",
+   "p": 0.579
+  }
+ ],
+ "Larygospasm": [
+  {
+   "feature": "E_194",
+   "text": "Have you noticed a high pitched sound when breathing in?",
+   "p": 1.0
+  },
+  {
+   "feature": "E_125",
+   "text": "Have you ever been diagnosed with gastroesophageal reflux?",
+   "p": 0.512
+  },
+  {
+   "feature": "E_116",
+   "text": "Have you had a cold in the last 2 weeks?",
+   "p": 0.532
+  },
+  {
+   "feature": "E_222",
+   "text": "Are you exposed to secondhand cigarette smoke on a daily basis?",
+   "p": 0.521
+  },
+  {
+   "feature": "E_124",
+   "text": "Do you have asthma or have you ever had to use a bronchodilator in the past?",
+   "p": 0.521
+  },
+  {
+   "feature": "E_79",
+   "text": "Do you smoke cigarettes?",
+   "p": 0.537
+  }
+ ],
+ "Localized edema": [
+  {
+   "feature": "E_152_@_V_52",
+   "text": "Where is the swelling located: thigh(L)",
+   "p": 0.779
+  },
+  {
+   "feature": "E_152_@_V_72",
+   "text": "Where is the swelling located: dorsal aspect of the foot(R)",
+   "p": 0.778
+  },
+  {
+   "feature": "E_152_@_V_51",
+   "text": "Where is the swelling located: thigh(R)",
+   "p": 0.777
+  },
+  {
+   "feature": "E_137",
+   "text": "Have you ever had surgery to remove lymph nodes?",
+   "p": 0.752
+  },
+  {
+   "feature": "E_152_@_V_34",
+   "text": "Where is the swelling located: ankle(R)",
+   "p": 0.779
+  },
+  {
+   "feature": "E_152_@_V_35",
+   "text": "Where is the swelling located: ankle(L)",
+   "p": 0.777
+  },
+  {
+   "feature": "E_126",
+   "text": "Do you have liver cirrhosis?",
+   "p": 0.667
+  },
+  {
+   "feature": "E_197",
+   "text": "Do you have a known kidney problem resulting in an inability to retain proteins?",
+   "p": 0.667
+  }
+ ],
+ "Myasthenia gravis": [
+  {
+   "feature": "E_52",
+   "text": "Do you have the perception of seeing two images of a single object seen overlapping or adjacent to each other (double vision)?",
+   "p": 0.748
+  },
+  {
+   "feature": "E_63",
+   "text": "Do you have difficulty articulating words/speaking?",
+   "p": 0.746
+  },
+  {
+   "feature": "E_38",
+   "text": "Do you have pain or weakness in your jaw?",
+   "p": 0.662
+  },
+  {
+   "feature": "E_28",
+   "text": "Are there any members of your family who have been diagnosed myasthenia gravis?",
+   "p": 0.651
+  },
+  {
+   "feature": "E_65",
+   "text": "Do you have difficulty swallowing, or have a feeling of discomfort/blockage when swallowing?",
+   "p": 0.763
+  },
+  {
+   "feature": "E_172",
+   "text": "Do you have a hard time opening/raising one or both eyelids?",
+   "p": 0.743
+  },
+  {
+   "feature": "E_84",
+   "text": "Do you feel weakness in both arms and/or both legs?",
+   "p": 0.64
+  },
+  {
+   "feature": "E_90",
+   "text": "Do your symptoms of muscle weakness increase with fatigue and/or stress?",
+   "p": 0.495
+  }
+ ],
+ "Myocarditis": [
+  {
+   "feature": "E_64",
+   "text": "Do you feel out of breath with minimal physical effort?",
+   "p": 0.604
+  },
+  {
+   "feature": "E_0",
+   "text": "Have you recently had a viral infection?",
+   "p": 0.714
+  },
+  {
+   "feature": "E_175",
+   "text": "Have you noticed any new fatigue, generalized and vague discomfort, diffuse (widespread) muscle aches or a change in your general well-being related to your consultation today?",
+   "p": 0.583
+  },
+  {
+   "feature": "E_217",
+   "text": "Are your symptoms worse when lying down and alleviated while sitting up?",
+   "p": 0.627
+  },
+  {
+   "feature": "E_218",
+   "text": "Do you have symptoms that are increased with physical exertion but alleviated with rest?",
+   "p": 0.646
+  },
+  {
+   "feature": "E_54_@_V_179",
+   "text": "Characterize your pain: a knife stroke",
+   "p": 0.758
+  },
+  {
+   "feature": "E_155",
+   "text": "Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations?",
+   "p": 0.536
+  },
+  {
+   "feature": "E_55_@_V_160",
+   "text": "Do you feel pain somewhere: breast(L)",
+   "p": 0.577
+  }
+ ],
+ "PSVT": [
+  {
+   "feature": "E_155",
+   "text": "Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations?",
+   "p": 0.989
+  },
+  {
+   "feature": "E_213",
+   "text": "Have you recently taken decongestants or other substances that may have stimulant effects?",
+   "p": 0.599
+  },
+  {
+   "feature": "E_60",
+   "text": "Do you consume energy drinks regularly?",
+   "p": 0.599
+  },
+  {
+   "feature": "E_35",
+   "text": "Do you regularly drink coffee or tea?",
+   "p": 0.55
+  },
+  {
+   "feature": "E_16",
+   "text": "Do you feel anxious?",
+   "p": 0.679
+  },
+  {
+   "feature": "E_62",
+   "text": "Do you regularly take stimulant drugs?",
+   "p": 0.702
+  },
+  {
+   "feature": "E_76",
+   "text": "Do you feel slightly dizzy or lightheaded?",
+   "p": 0.714
+  },
+  {
+   "feature": "E_82",
+   "text": "Do you feel lightheaded and dizzy or do you feel like you are about to faint?",
+   "p": 0.687
+  }
+ ],
+ "Pancreatic neoplasm": [
+  {
+   "feature": "E_223",
+   "text": "Are there members of your family who have been diagnosed with pancreatic cancer?",
+   "p": 0.749
+  },
+  {
+   "feature": "E_188",
+   "text": "Do you have pale stools and dark urine?",
+   "p": 0.725
+  },
+  {
+   "feature": "E_130_@_V_107",
+   "text": "What color is the rash: yellow",
+   "p": 0.719
+  },
+  {
+   "feature": "E_133_@_V_197",
+   "text": "Where is the affected region located: epigastric",
+   "p": 0.719
+  },
+  {
+   "feature": "E_6",
+   "text": "Do you have chronic pancreatitis?",
+   "p": 0.642
+  },
+  {
+   "feature": "E_54_@_V_182",
+   "text": "Characterize your pain: a cramp",
+   "p": 0.739
+  },
+  {
+   "feature": "E_162",
+   "text": "Have you had an involuntary weight loss over the last 3 months?",
+   "p": 0.618
+  },
+  {
+   "feature": "E_55_@_V_104",
+   "text": "Do you feel pain somewhere: hypochondrium(L)",
+   "p": 0.61
+  }
+ ],
+ "Panic attack": [
+  {
+   "feature": "E_111",
+   "text": "Do you feel like you are dying or were you afraid that you were about do die?",
+   "p": 0.768
+  },
+  {
+   "feature": "E_81",
+   "text": "Do you suffer from chronic anxiety?",
+   "p": 0.752
+  },
+  {
+   "feature": "E_80",
+   "text": "Have you ever been diagnosed with depression?",
+   "p": 0.734
+  },
+  {
+   "feature": "E_171",
+   "text": "Do you feel like you are detached from your own body or your surroundings?",
+   "p": 0.715
+  },
+  {
+   "feature": "E_185",
+   "text": "Have you ever had a head trauma?",
+   "p": 0.714
+  },
+  {
+   "feature": "E_157",
+   "text": "Have you recently had numbness, loss of sensation or tingling, in both arms and legs and around your mouth?",
+   "p": 0.804
+  },
+  {
+   "feature": "E_138",
+   "text": "Do you suffer from fibromyalgia?",
+   "p": 0.663
+  },
+  {
+   "feature": "E_16",
+   "text": "Do you feel anxious?",
+   "p": 0.671
+  }
+ ],
+ "Pericarditis": [
+  {
+   "feature": "E_3",
+   "text": "Have you ever had a pericarditis?",
+   "p": 0.837
+  },
+  {
+   "feature": "E_57_@_V_171",
+   "text": "Does the pain radiate to another location: posterior chest wall(L)",
+   "p": 0.751
+  },
+  {
+   "feature": "E_0",
+   "text": "Have you recently had a viral infection?",
+   "p": 0.75
+  },
+  {
+   "feature": "E_57_@_V_170",
+   "text": "Does the pain radiate to another location: posterior chest wall(R)",
+   "p": 0.747
+  },
+  {
+   "feature": "E_217",
+   "text": "Are your symptoms worse when lying down and alleviated while sitting up?",
+   "p": 0.711
+  },
+  {
+   "feature": "E_220",
+   "text": "Do you have pain that is increased when you breathe in deeply?",
+   "p": 0.695
+  },
+  {
+   "feature": "E_57_@_V_39",
+   "text": "Does the pain radiate to another location: thoracic spine",
+   "p": 0.746
+  },
+  {
+   "feature": "E_55_@_V_160",
+   "text": "Do you feel pain somewhere: breast(L)",
+   "p": 0.707
+  }
+ ],
+ "Pneumonia": [
+  {
+   "feature": "E_131_@_V_12",
+   "text": "Do your lesions peel off: Y",
+   "p": 0.993
+  },
+  {
+   "feature": "E_95",
+   "text": "Do you have Parkinson’s disease?",
+   "p": 0.652
+  },
+  {
+   "feature": "E_130_@_V_156",
+   "text": "What color is the rash: pink",
+   "p": 0.993
+  },
+  {
+   "feature": "E_107",
+   "text": "Have you ever had a stroke?",
+   "p": 0.586
+  },
+  {
+   "feature": "E_118",
+   "text": "Have you ever had pneumonia?",
+   "p": 0.806
+  },
+  {
+   "feature": "E_94",
+   "text": "Have you had chills or shivers?",
+   "p": 0.688
+  },
+  {
+   "feature": "E_106",
+   "text": "Do you have heart failure?",
+   "p": 0.73
+  },
+  {
+   "feature": "E_77",
+   "text": "Do you have a cough that produces colored or more abundant sputum than usual?",
+   "p": 0.853
+  }
+ ],
+ "Possible NSTEMI / STEMI": [
+  {
+   "feature": "E_108",
+   "text": "Do you have a problem with poor circulation?",
+   "p": 0.732
+  },
+  {
+   "feature": "E_54_@_V_196",
+   "text": "Characterize your pain: scary",
+   "p": 0.741
+  },
+  {
+   "feature": "E_2",
+   "text": "Are you infected with the human immunodeficiency virus (HIV)?",
+   "p": 0.67
+  },
+  {
+   "feature": "E_71",
+   "text": "Do you have high cholesterol or do you take medications to treat high cholesterol?",
+   "p": 0.751
+  },
+  {
+   "feature": "E_57_@_V_33",
+   "text": "Does the pain radiate to another location: thyroid cartilage",
+   "p": 0.74
+  },
+  {
+   "feature": "E_54_@_V_193",
+   "text": "Characterize your pain: sickening",
+   "p": 0.743
+  },
+  {
+   "feature": "E_57_@_V_31",
+   "text": "Does the pain radiate to another location: biceps(L)",
+   "p": 0.743
+  },
+  {
+   "feature": "E_57_@_V_30",
+   "text": "Does the pain radiate to another location: biceps(R)",
+   "p": 0.744
+  }
+ ],
+ "Pulmonary embolism": [
+  {
+   "feature": "E_196",
+   "text": "Have you had surgery within the last month?",
+   "p": 0.953
+  },
+  {
+   "feature": "E_57_@_V_56",
+   "text": "Does the pain radiate to another location: side of the chest(L)",
+   "p": 0.73
+  },
+  {
+   "feature": "E_57_@_V_55",
+   "text": "Does the pain radiate to another location: side of the chest(R)",
+   "p": 0.728
+  },
+  {
+   "feature": "E_55_@_V_127",
+   "text": "Do you feel pain somewhere: scapula(R)",
+   "p": 0.728
+  },
+  {
+   "feature": "E_55_@_V_128",
+   "text": "Do you feel pain somewhere: scapula(L)",
+   "p": 0.723
+  },
+  {
+   "feature": "E_34",
+   "text": "Do you have an active cancer?",
+   "p": 0.676
+  },
+  {
+   "feature": "E_110",
+   "text": "Have you been unable to move or get up for more than 3 consecutive days within the last 4 weeks?",
+   "p": 0.61
+  },
+  {
+   "feature": "E_57_@_V_128",
+   "text": "Does the pain radiate to another location: scapula(L)",
+   "p": 0.726
+  }
+ ],
+ "Pulmonary neoplasm": [
+  {
+   "feature": "E_191",
+   "text": "Are you a former smoker?",
+   "p": 0.8
+  },
+  {
+   "feature": "E_224",
+   "text": "Do you have family members who have had lung cancer?",
+   "p": 0.66
+  },
+  {
+   "feature": "E_162",
+   "text": "Have you had an involuntary weight loss over the last 3 months?",
+   "p": 0.796
+  },
+  {
+   "feature": "E_222",
+   "text": "Are you exposed to secondhand cigarette smoke on a daily basis?",
+   "p": 0.783
+  },
+  {
+   "feature": "E_45",
+   "text": "Have you been coughing up blood?",
+   "p": 0.86
+  },
+  {
+   "feature": "E_161",
+   "text": "Have you recently had a loss of appetite or do you get full more quickly then usually?",
+   "p": 0.607
+  },
+  {
+   "feature": "E_55_@_V_171",
+   "text": "Do you feel pain somewhere: posterior chest wall(L)",
+   "p": 0.607
+  },
+  {
+   "feature": "E_55_@_V_170",
+   "text": "Do you feel pain somewhere: posterior chest wall(R)",
+   "p": 0.612
+  }
+ ],
+ "SLE": [
+  {
+   "feature": "E_130_@_V_157",
+   "text": "What color is the rash: red",
+   "p": 0.972
+  },
+  {
+   "feature": "E_133_@_V_108",
+   "text": "Where is the affected region located: cheek(R)",
+   "p": 0.667
+  },
+  {
+   "feature": "E_133_@_V_122",
+   "text": "Where is the affected region located: nose",
+   "p": 0.666
+  },
+  {
+   "feature": "E_133_@_V_109",
+   "text": "Where is the affected region located: cheek(L)",
+   "p": 0.663
+  },
+  {
+   "feature": "E_206",
+   "text": "Do you have painful mouth ulcers or sores?",
+   "p": 0.653
+  },
+  {
+   "feature": "E_102",
+   "text": "Are you consulting because you have high blood pressure?",
+   "p": 0.583
+  },
+  {
+   "feature": "E_55_@_V_195",
+   "text": "Do you feel pain somewhere: shoulder(L)",
+   "p": 0.642
+  },
+  {
+   "feature": "E_55_@_V_194",
+   "text": "Do you feel pain somewhere: shoulder(R)",
+   "p": 0.64
+  }
+ ],
+ "Sarcoidosis": [
+  {
+   "feature": "E_55_@_V_63",
+   "text": "Do you feel pain somewhere: finger (ring finger)(R)",
+   "p": 0.58
+  },
+  {
+   "feature": "E_55_@_V_68",
+   "text": "Do you feel pain somewhere: finger (index)(L)",
+   "p": 0.572
+  },
+  {
+   "feature": "E_43",
+   "text": "Have you lost consciousness associated with violent and sustained muscle contractions or had an absence episode?",
+   "p": 0.571
+  },
+  {
+   "feature": "E_55_@_V_69",
+   "text": "Do you feel pain somewhere: finger (middle)(R)",
+   "p": 0.569
+  },
+  {
+   "feature": "E_55_@_V_70",
+   "text": "Do you feel pain somewhere: finger (middle)(L)",
+   "p": 0.567
+  },
+  {
+   "feature": "E_55_@_V_67",
+   "text": "Do you feel pain somewhere: finger (index)(R)",
+   "p": 0.566
+  },
+  {
+   "feature": "E_74",
+   "text": "Have you noticed a diffuse (widespread) redness in one or both eyes?",
+   "p": 0.553
+  },
+  {
+   "feature": "E_55_@_V_64",
+   "text": "Do you feel pain somewhere: finger (ring finger)(L)",
+   "p": 0.533
+  }
+ ],
+ "Scombroid food poisoning": [
+  {
+   "feature": "E_92",
+   "text": "Did your cheeks suddenly turn red?",
+   "p": 0.985
+  },
+  {
+   "feature": "E_187",
+   "text": "Did you eat dark-fleshed fish (such as tuna) or Swiss cheese before the reaction occurred?",
+   "p": 0.978
+  },
+  {
+   "feature": "E_130_@_V_156",
+   "text": "What color is the rash: pink",
+   "p": 1.0
+  },
+  {
+   "feature": "E_136",
+   "text": "How severe is the itching?",
+   "p": 1.0
+  },
+  {
+   "feature": "E_133_@_V_32",
+   "text": "Where is the affected region located: mouth",
+   "p": 0.673
+  },
+  {
+   "feature": "E_133_@_V_33",
+   "text": "Where is the affected region located: thyroid cartilage",
+   "p": 0.667
+  },
+  {
+   "feature": "E_133_@_V_31",
+   "text": "Where is the affected region located: biceps(L)",
+   "p": 0.667
+  },
+  {
+   "feature": "E_133_@_V_30",
+   "text": "Where is the affected region located: biceps(R)",
+   "p": 0.665
+  }
+ ],
+ "Spontaneous pneumothorax": [
+  {
+   "feature": "E_21",
+   "text": "Have you ever had a spontaneous pneumothorax?",
+   "p": 0.846
+  },
+  {
+   "feature": "E_165",
+   "text": "Have any of your family members ever had a pneumothorax?",
+   "p": 0.664
+  },
+  {
+   "feature": "E_54_@_V_71",
+   "text": "Characterize your pain: heartbreaking",
+   "p": 0.75
+  },
+  {
+   "feature": "E_220",
+   "text": "Do you have pain that is increased when you breathe in deeply?",
+   "p": 0.903
+  },
+  {
+   "feature": "E_54_@_V_191",
+   "text": "Characterize your pain: violent",
+   "p": 0.748
+  },
+  {
+   "feature": "E_14",
+   "text": "Do you have chest pain even at rest?",
+   "p": 0.569
+  },
+  {
+   "feature": "E_55_@_V_160",
+   "text": "Do you feel pain somewhere: breast(L)",
+   "p": 0.746
+  },
+  {
+   "feature": "E_55_@_V_159",
+   "text": "Do you feel pain somewhere: breast(R)",
+   "p": 0.758
+  }
+ ],
+ "Spontaneous rib fracture": [
+  {
+   "feature": "E_216",
+   "text": "Do you have pain that is increased with movement?",
+   "p": 0.996
+  },
+  {
+   "feature": "E_153",
+   "text": "Are you being treated for osteoporosis?",
+   "p": 0.741
+  },
+  {
+   "feature": "E_37",
+   "text": "Do you have metastatic cancer?",
+   "p": 0.674
+  },
+  {
+   "feature": "E_203",
+   "text": "Do you have intense coughing fits?",
+   "p": 0.842
+  },
+  {
+   "feature": "E_220",
+   "text": "Do you have pain that is increased when you breathe in deeply?",
+   "p": 0.992
+  },
+  {
+   "feature": "E_54_@_V_71",
+   "text": "Characterize your pain: heartbreaking",
+   "p": 0.715
+  },
+  {
+   "feature": "E_54_@_V_191",
+   "text": "Characterize your pain: violent",
+   "p": 0.714
+  },
+  {
+   "feature": "E_57_@_V_171",
+   "text": "Does the pain radiate to another location: posterior chest wall(L)",
+   "p": 0.699
+  }
+ ],
+ "Stable angina": [
+  {
+   "feature": "E_225",
+   "text": "Do you have close family members who had a cardiovascular disease problem before the age of 50?",
+   "p": 0.768
+  },
+  {
+   "feature": "E_143",
+   "text": "Do you exercise regularly, 4 times per week or more?",
+   "p": 0.657
+  },
+  {
+   "feature": "E_218",
+   "text": "Do you have symptoms that are increased with physical exertion but alleviated with rest?",
+   "p": 0.839
+  },
+  {
+   "feature": "E_71",
+   "text": "Do you have high cholesterol or do you take medications to treat high cholesterol?",
+   "p": 0.704
+  },
+  {
+   "feature": "E_105",
+   "text": "Have you ever had a heart attack or do you have angina (chest pain)?",
+   "p": 0.82
+  },
+  {
+   "feature": "E_57_@_V_33",
+   "text": "Does the pain radiate to another location: thyroid cartilage",
+   "p": 0.689
+  },
+  {
+   "feature": "E_57_@_V_194",
+   "text": "Does the pain radiate to another location: shoulder(R)",
+   "p": 0.693
+  },
+  {
+   "feature": "E_57_@_V_30",
+   "text": "Does the pain radiate to another location: biceps(R)",
+   "p": 0.686
+  }
+ ],
+ "Tuberculosis": [
+  {
+   "feature": "E_2",
+   "text": "Are you infected with the human immunodeficiency virus (HIV)?",
+   "p": 0.61
+  },
+  {
+   "feature": "E_61",
+   "text": "Are you currently using intravenous drugs?",
+   "p": 0.574
+  },
+  {
+   "feature": "E_44",
+   "text": "Do you take corticosteroids?",
+   "p": 0.54
+  },
+  {
+   "feature": "E_45",
+   "text": "Have you been coughing up blood?",
+   "p": 0.771
+  },
+  {
+   "feature": "E_208",
+   "text": "Is your BMI less than 18.5, or are you underweight?",
+   "p": 0.631
+  },
+  {
+   "feature": "E_69",
+   "text": "Do you have diabetes?",
+   "p": 0.692
+  },
+  {
+   "feature": "E_162",
+   "text": "Have you had an involuntary weight loss over the last 3 months?",
+   "p": 0.58
+  },
+  {
+   "feature": "E_201",
+   "text": "Do you have a cough?",
+   "p": 1.0
+  }
+ ],
+ "URTI": [
+  {
+   "feature": "E_97",
+   "text": "Do you have a sore throat?",
+   "p": 0.78
+  },
+  {
+   "feature": "E_48",
+   "text": "Do you live with 4 or more people?",
+   "p": 0.714
+  },
+  {
+   "feature": "E_222",
+   "text": "Are you exposed to secondhand cigarette smoke on a daily basis?",
+   "p": 0.631
+  },
+  {
+   "feature": "E_41",
+   "text": "Have you been in contact with a person with similar symptoms in the past 2 weeks?",
+   "p": 0.655
+  },
+  {
+   "feature": "E_55_@_V_124",
+   "text": "Do you feel pain somewhere: occiput",
+   "p": 0.548
+  },
+  {
+   "feature": "E_49",
+   "text": "Do you attend or work in a daycare?",
+   "p": 0.615
+  },
+  {
+   "feature": "E_181",
+   "text": "Do you have nasal congestion or a clear runny nose?",
+   "p": 0.807
+  },
+  {
+   "feature": "E_144",
+   "text": "Do you have diffuse (widespread) muscle pain?",
+   "p": 0.588
+  }
+ ],
+ "Unstable angina": [
+  {
+   "feature": "E_13",
+   "text": "Do you find that your symptoms have worsened over the last 2 weeks and that progressively less effort is required to cause the symptoms?",
+   "p": 0.696
+  },
+  {
+   "feature": "E_14",
+   "text": "Do you have chest pain even at rest?",
+   "p": 0.659
+  },
+  {
+   "feature": "E_225",
+   "text": "Do you have close family members who had a cardiovascular disease problem before the age of 50?",
+   "p": 0.766
+  },
+  {
+   "feature": "E_143",
+   "text": "Do you exercise regularly, 4 times per week or more?",
+   "p": 0.655
+  },
+  {
+   "feature": "E_57_@_V_33",
+   "text": "Does the pain radiate to another location: thyroid cartilage",
+   "p": 0.727
+  },
+  {
+   "feature": "E_71",
+   "text": "Do you have high cholesterol or do you take medications to treat high cholesterol?",
+   "p": 0.704
+  },
+  {
+   "feature": "E_105",
+   "text": "Have you ever had a heart attack or do you have angina (chest pain)?",
+   "p": 0.817
+  },
+  {
+   "feature": "E_57_@_V_30",
+   "text": "Does the pain radiate to another location: biceps(R)",
+   "p": 0.721
+  }
+ ],
+ "Viral pharyngitis": [
+  {
+   "feature": "E_55_@_V_33",
+   "text": "Do you feel pain somewhere: thyroid cartilage",
+   "p": 0.795
+  },
+  {
+   "feature": "E_55_@_V_21",
+   "text": "Do you feel pain somewhere: tonsil(L)",
+   "p": 0.798
+  },
+  {
+   "feature": "E_55_@_V_20",
+   "text": "Do you feel pain somewhere: tonsil(R)",
+   "p": 0.797
+  },
+  {
+   "feature": "E_55_@_V_137",
+   "text": "Do you feel pain somewhere: palace",
+   "p": 0.794
+  },
+  {
+   "feature": "E_41",
+   "text": "Have you been in contact with a person with similar symptoms in the past 2 weeks?",
+   "p": 0.799
+  },
+  {
+   "feature": "E_55_@_V_148",
+   "text": "Do you feel pain somewhere: pharynx",
+   "p": 0.796
+  },
+  {
+   "feature": "E_49",
+   "text": "Do you attend or work in a daycare?",
+   "p": 0.717
+  },
+  {
+   "feature": "E_54_@_V_181",
+   "text": "Characterize your pain: burning",
+   "p": 0.838
+  }
+ ],
+ "Whooping cough": [
+  {
+   "feature": "E_166",
+   "text": "Did you vomit after coughing?",
+   "p": 0.976
+  },
+  {
+   "feature": "E_40",
+   "text": "Have you been in contact with someone who has had pertussis (whoooping cough)?",
+   "p": 0.661
+  },
+  {
+   "feature": "E_112",
+   "text": "Do you wheeze while inhaling or is your breathing noisy after coughing spells?",
+   "p": 0.577
+  },
+  {
+   "feature": "E_209",
+   "text": "Are your vaccinations up to date?",
+   "p": 0.926
+  },
+  {
+   "feature": "E_203",
+   "text": "Do you have intense coughing fits?",
+   "p": 0.633
+  },
+  {
+   "feature": "E_124",
+   "text": "Do you have asthma or have you ever had to use a bronchodilator in the past?",
+   "p": 0.569
+  },
+  {
+   "feature": "E_70",
+   "text": "Are you significantly overweight compared to people of the same height as you?",
+   "p": 0.508
+  }
+ ]
+}
