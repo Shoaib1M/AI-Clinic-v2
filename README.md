@@ -69,8 +69,8 @@ I wanted an intake that behaves like a good triage nurse:
 |---|---|
 | 🧠 **Asks, doesn't guess** | Each question is chosen by expected information gain over the current belief. **2.7 questions** on average reach **98.7%** top-1 on held-out patients; 20 random questions reach 74%. |
 | 🧪 **Seven models, one protocol** | Naive Bayes, logistic regression, random forest (v1), XGBoost, LightGBM, a residual MLP and a set transformer — trained on simulated partial interviews on an RTX 4050 and judged **inside the agent loop**, not just as classifiers. |
-| 🎯 **Calibrated, so stopping means something** | Temperature-scaled probabilities (ECE **0.005**). The stopping rule and the urgency rule both read probabilities directly, so they have to be honest. |
-| 🚨 **Rules decide urgency** | Thirteen deterministic red-flag rules plus a probability-mass rule on severity-1/2 conditions. **0.3%** of urgent patients missed. Emergencies end the interview and jump the queue. |
+| 🎯 **Calibrated, so stopping means something** | Temperature-scaled probabilities (ECE **0.007**). The stopping rule and the urgency rule both read probabilities directly, so they have to be honest. |
+| 🚨 **Rules decide urgency** | Thirteen deterministic red-flag rules plus a probability-mass rule on severity-1/2 conditions. **0.4%** of urgent patients missed. Emergencies end the interview and jump the queue. |
 | 🧾 **An LLM that can't invent** | Gemini chooses symptoms only from a closed list; its note loses any citation that doesn't exist, any condition the model didn't rank and any percentage; the copilot gets numbers only from tools. |
 | 🏥 **A real clinic around it** | Calendar with clash detection, QR intake links, a status machine, RxNorm drug names, an openFDA allergy check, PDF prescriptions, live model-vs-doctor agreement, an audit log, Ctrl+K and dark mode. |
 | ✅ **Tested end to end** | 48 pytest (ML maths, agent, triage, LLM guardrails, API, PDF) · 10 Vitest · Playwright booking → phone intake → doctor review · CI on every push. |
@@ -170,7 +170,7 @@ sequenceDiagram
 ```mermaid
 flowchart TD
     S["Answers so far<br/>positives + asked/denied + age, sex"] --> E["Encode: 903 features<br/>+ 212 'asked' bits + 4 demographics"]
-    E --> M["XGBoost (ONNX) → logits<br/>÷ temperature 0.88 → p(condition)"]
+    E --> M["XGBoost (ONNX) → logits<br/>÷ temperature 0.69 → p(condition)"]
     M --> T{"Triage rules"}
     T -->|"red flag: lost consciousness,<br/>chest pain at rest, stridor…"| X1["🚨 stop — emergency"]
     T --> C{"top-1 ≥ 0.85<br/>after ≥ 3 questions?"}
@@ -274,7 +274,8 @@ Static columns: 20,000 test patients. Agent columns: each model inside the same 
 
 The **MLP** is the best classifier on its own (90.9% top-1 on partial interviews, lowest log-loss),
 but **XGBoost is the best agent**: 98.7% top-1, 99.9% top-3, best calibration (ECE 0.005), 0.4%
-urgent missed. The MLP is more confident, so it stops sooner and misses more. **Choosing the model
+urgent missed. The served model keeps its **first 100 of 293 boosting rounds** (13 MB instead of 46 MB),
+so the API peaks at ~300 MB and fits a 512 MB free host; agent accuracy is unchanged within noise. The MLP is more confident, so it stops sooner and misses more. **Choosing the model
 by end-to-end agent metrics instead of classifier accuracy** is the main methodological lesson of
 the project. The random forest misses the fewest urgent cases only because it is badly calibrated —
 it is rarely confident, so it asks 8 questions.
@@ -285,16 +286,16 @@ Run on the exact artifact the API loads (`artifacts/model.onnx` + its temperatur
 
 | Policy | Top-1 | Top-3 | Questions | Urgent missed | Over-triage |
 |---|:-:|:-:|:-:|:-:|:-:|
-| Chief complaint only | 37.7% | 60.0% | 0 | 25.9% | 20.5% |
-| 20 random questions | 74.4% | 90.3% | 20 | 5.7% | 11.0% |
-| Information gain, budget 20, no early stop | 99.6% | 99.9% | 3.9 | 0.2% | 5.2% |
-| **Information gain + stop at 0.85 (deployed)** | **98.7%** | **99.9%** | **2.7** | **0.3%** | **4.6%** |
+| Chief complaint only | 38.3% | 60.9% | 0 | 28.9% | 18.4% |
+| 20 random questions | 74.1% | 89.9% | 20 | 6.4% | 11.4% |
+| Information gain, budget 20, no early stop | 99.4% | 99.9% | 4.2 | 0.3% | 5.5% |
+| **Information gain + stop at 0.85 (deployed)** | **98.7%** | **99.8%** | **2.7** | **0.4%** | **4.9%** |
 | Every answer known (upper bound) | 99.8% | 100% | all | — | — |
 
 ![Top-3 accuracy by number of questions: information gain reaches 99% within about five questions, random questions stay below 94% after thirty](docs/img/questions_vs_accuracy.png)
 
 **How many questions before it is safe to stop?** On DDXPlus, raising the threshold from 0.85 to
-0.95 costs 0.2 extra questions and removes a third of the remaining top-1 errors — stopping on a
+0.95 costs 0.4 extra questions and removes about 40% of the remaining top-1 errors — stopping on a
 calibrated confidence is cheap. Synthetic patients answer perfectly, so real patients will need more.
 
 ### Bugs I found by testing the real thing, not by error messages

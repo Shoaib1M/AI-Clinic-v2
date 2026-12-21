@@ -61,7 +61,7 @@ A model trained only on complete records has never seen "cough = yes, fever = un
 training batch therefore samples a fresh simulated interview per patient on the GPU: the chief
 complaint is always known, each positive group is revealed with probability *u*, negatives with
 probability *v*, detail cards follow their parent, and 15% of rows are fully revealed. One model
-then works after 0, 5 or 30 questions, and still scores 99.6% top-1 with full evidence.
+then works after 0, 5 or 30 questions, and still scores 99.8% top-1 with full evidence.
 
 ## LLM boundaries
 

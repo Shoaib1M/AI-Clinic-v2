@@ -27,6 +27,8 @@ def describe(kb, name: str) -> str:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--run", default="mlp")
+    ap.add_argument("--rounds", type=int, default=None,
+                    help="tree models: keep only the first N boosting rounds (memory: 100 rounds fit a 512 MB host)")
     args = ap.parse_args()
     kb = load_kb()
 
@@ -58,6 +60,8 @@ def main() -> None:
         saved = pickle.loads((RUNS / f"{args.run}.pkl").read_bytes())
         model = saved["model"]
         model.set_params(device="cpu")
+        if args.rounds and args.rounds < model.get_booster().num_boosted_rounds():
+            model._Booster = model.get_booster()[: args.rounds]  # most of the accuracy is in the early rounds
         onx = convert_xgboost(model, initial_types=[("x", FloatTensorType([None, kb.n_inputs]))], target_opset=15)
         out.write_bytes(onx.SerializeToString())
         sess = ort.InferenceSession(str(out), providers=["CPUExecutionProvider"])
@@ -73,7 +77,9 @@ def main() -> None:
             val[regime] = {"raw": metrics(probs, va.y), "calibrated": metrics(softmax(logits, temperature), va.y)}
         trees = model.get_booster().num_boosted_rounds()
         info = {"arch": "xgboost", "params": trees * kb.n_classes, "temperature": temperature, "validation": val,
-                "history": [], "output": "probabilities", "trees": trees * kb.n_classes}
+                "history": [], "output": "probabilities", "trees": trees * kb.n_classes, "rounds": trees,
+                "rounds_trained": saved["model"].get_booster().num_boosted_rounds() if not args.rounds else
+                pickle.loads((RUNS / f"{args.run}.pkl").read_bytes())["model"].get_booster().num_boosted_rounds()}
     print(f"wrote {out} ({out.stat().st_size / 1e6:.1f} MB), parity ok")
 
     train = load_split(kb, "train")

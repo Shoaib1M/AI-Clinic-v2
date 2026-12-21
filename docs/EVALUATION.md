@@ -42,8 +42,11 @@ each model inside the intake agent on 2,000 simulated interviews (stop at τ = 0
 lowest NLL), but **XGBoost is the best agent**: highest agent accuracy, best calibration and few
 missed urgent cases. The MLP's probabilities are sharper, so it stops sooner (2.3 questions) and
 misses more. The model to serve is the one that is best *inside the loop it is used in*, so
-XGBoost is exported to ONNX (46 MB, 14,357 trees, 0.8 ms per prediction on one CPU thread,
-temperature 0.88 fitted on validation) and served without XGBoost or PyTorch installed.
+XGBoost is exported to ONNX and served without XGBoost or PyTorch installed. Only its **first 100
+of 293 boosting rounds** are kept (4,900 trees, 13 MB instead of 46 MB): building 14,357 trees in
+memory briefly needed ~700 MB and crashed a 512 MB host, while 100 rounds peak at ~300 MB for the whole
+API. On 2,000 simulated interviews the truncated model scored 98.1% vs 98.2% top-1 and 0.7% vs 0.6%
+missed urgent (one patient) — within noise. Temperature 0.69 is re-fitted on validation for it.
 
 The random forest misses the fewest urgent cases only because it is poorly calibrated: it is
 rarely confident, so it asks 8 questions on average.
@@ -56,13 +59,13 @@ loads (`backend/artifacts/model.onnx` + its temperature) through the same agent 
 
 | Policy | Top-1 | Top-3 | Mean questions | ECE | Missed urgent | Over-triage |
 | --- | --- | --- | --- | --- | --- | --- |
-| Chief complaint only | 37.7% | 60.0% | 0 | 0.041 | 25.9% | 20.5% |
-| 5 random questions | 62.4% | 82.2% | 5.0 | 0.030 | 8.0% | 16.4% |
-| 20 random questions | 74.4% | 90.3% | 20.0 | 0.030 | 5.7% | 11.0% |
-| Information gain, budget 5 | 96.5% | 99.1% | 2.9 | 0.009 | 0.8% | 5.9% |
-| Information gain, budget 20 | 99.6% | 99.9% | 3.9 | 0.002 | 0.2% | 5.2% |
-| **Information gain + stop at τ = 0.85 (deployed)** | **98.7%** | **99.9%** | **2.7** | **0.005** | **0.3%** | **4.6%** |
-| Information gain + stop at τ = 0.95 | 99.3% | 99.9% | 2.9 | 0.004 | 0.2% | 4.6% |
+| Chief complaint only | 38.3% | 60.9% | 0 | 0.074 | 28.9% | 18.4% |
+| 5 random questions | 62.4% | 82.0% | 5.0 | 0.045 | 9.8% | 15.7% |
+| 20 random questions | 74.1% | 89.9% | 20.0 | 0.029 | 6.4% | 11.4% |
+| Information gain, budget 5 | 95.4% | 98.0% | 2.9 | 0.011 | 1.5% | 5.7% |
+| Information gain, budget 20 | 99.4% | 99.9% | 4.2 | 0.003 | 0.3% | 5.5% |
+| **Information gain + stop at τ = 0.85 (deployed)** | **98.7%** | **99.8%** | **2.7** | **0.007** | **0.4%** | **4.9%** |
+| Information gain + stop at τ = 0.95 | 99.2% | 99.8% | 3.1 | 0.003 | 0.2% | 5.1% |
 | Full evidence (upper bound) | 99.8% | 100% | all | | | |
 
 Question counts include detail cards. "Missed urgent" is the share of patients whose true
@@ -81,14 +84,14 @@ random questions stay below 94%.
 
 This is the research question the project is set up to answer. On DDXPlus:
 
-* Stopping on confidence alone is cheap: τ = 0.85 → 0.95 costs 0.2 extra questions and removes a
-  third of the remaining top-1 errors.
+* Stopping on confidence alone is cheap: τ = 0.85 → 0.95 costs 0.4 extra questions and removes about
+  40% of the remaining top-1 errors.
 * A minimum of 3 questions before a "confident" stop was added after a live test: the agent was
   99.5% sure of tuberculosis from "cough, fever, short of breath" with nothing asked, a state the
   classifier rarely saw in training. The floor costs little on DDXPlus and protects against exactly
   this out-of-distribution overconfidence.
 * Rule-based red flags stop the interview immediately; together with the probability-mass rule
-  they keep missed urgent cases at 0.3%.
+  they keep missed urgent cases at 0.4%.
 
 The τ grid above was evaluated on the test split for reporting; the deployed τ = 0.85 was fixed
 beforehand, not chosen from this table.
@@ -96,7 +99,7 @@ beforehand, not chosen from this table.
 ## Calibration
 
 Temperature scaling on the validation set (partial-interview regime). For the served model,
-ECE on the agent's final beliefs is 0.005: when it says 90%, it is right about 90% of the time.
+ECE on the agent's final beliefs is 0.007: when it says 90%, it is right about 90% of the time.
 That matters because the stopping rule and the urgency rule both read probabilities directly.
 
 ## Live monitoring
