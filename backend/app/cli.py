@@ -186,6 +186,21 @@ def seed(reset: bool, use_connected: bool = False) -> None:
     print("sign in: dr.mehta / frontdesk with the passwords from .env")
 
 
+def sync_demo_passwords(db, settings) -> list[str]:
+    """Point existing demo accounts at the passwords in the environment (hashes are stored at seed time)."""
+    changed = []
+    for usernames, pw in ((("dr.mehta", "dr.rao"), settings.demo_doctor_password),
+                          (("frontdesk",), settings.demo_frontdesk_password)):
+        if not pw:
+            continue
+        for u in usernames:
+            doc = db.users.find_one({"username": u})
+            if doc and not verify_password(pw, doc["password_hash"]):
+                db.users.update_one({"_id": doc["_id"]}, {"$set": {"password_hash": hash_password(pw)}})
+                changed.append(u)
+    return changed
+
+
 def create_user(username: str, role: str, full_name: str) -> None:
     db = database.connect(get_settings())
     database.init_db(db)

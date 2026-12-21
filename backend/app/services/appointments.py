@@ -238,7 +238,7 @@ def serialize(appt: dict, patients: dict | None = None, doctors: dict | None = N
     }
     if full:
         out["intake"] = _intake_view(intake, role)
-        out["intake_link"] = (f"{get_settings().public_app_url}/intake/{intake['token']}"
+        out["intake_link"] = (f"{get_settings().app_url}/intake/{intake['token']}"
                               if intake.get("token") and intake.get("status") != "completed" else None)
         out["notes"] = appt.get("notes", "")
     return out

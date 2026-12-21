@@ -50,6 +50,11 @@ class Settings(BaseSettings):
 
     login_rate_limit: int = 10  # attempts per 5 minutes per username + IP
 
+    # hosting: serve the built React app from this API (one service, same-origin cookies)
+    static_dir: Path | None = None
+    # list the demo logins on the sign-in page even in production (public demo deployments)
+    show_demo_accounts: bool = False
+
     @field_validator("app_env")
     @classmethod
     def _env(cls, v: str) -> str:
@@ -69,6 +74,14 @@ class Settings(BaseSettings):
     @property
     def cors_list(self) -> list[str]:
         return [o.strip() for o in self.cors_origins.split(",") if o.strip()]
+
+    @property
+    def app_url(self) -> str:
+        """Public URL used in intake links. Render sets RENDER_EXTERNAL_URL automatically."""
+        import os
+
+        return (os.environ.get("RENDER_EXTERNAL_URL") if self.public_app_url == "http://localhost:5173" else None) \
+            or self.public_app_url
 
     @property
     def llm_enabled(self) -> bool:

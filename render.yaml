@@ -1,0 +1,35 @@
+# Render Blueprint: New + > Blueprint > pick this repo. One free web service, website + API.
+services:
+  - type: web
+    name: ai-clinic-v2
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    region: singapore
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: MONGODB_URI          # your Atlas connection string (Render asks for it on first deploy)
+        sync: false
+      - key: MONGODB_DB
+        value: ai_clinic_v2
+      - key: GEMINI_API_KEY       # optional; without it the app uses its offline fallbacks
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.8-flash
+      - key: GEMINI_FALLBACK_MODELS
+        value: gemini-3.5-flash-lite
+      - key: JWT_SECRET
+        generateValue: true
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: SHOW_DEMO_ACCOUNTS   # show the demo logins on the sign-in page of the public demo
+        value: "true"
+      - key: DEMO_DOCTOR_PASSWORD
+        sync: false
+      - key: DEMO_FRONTDESK_PASSWORD
+        sync: false
+      - key: CLINIC_TZ
+        value: Asia/Kolkata

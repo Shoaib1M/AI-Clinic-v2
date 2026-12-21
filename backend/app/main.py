@@ -10,6 +10,7 @@ import logging
 import time
 import uuid
 from contextlib import asynccontextmanager
+from pathlib import Path
 
 from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
@@ -38,6 +39,12 @@ def create_app(settings: Settings | None = None, connect_db: bool = True) -> Fas
                     from app.cli import seed
 
                     seed(reset=False, use_connected=True)
+                elif settings.show_demo_accounts:  # hosted demo: keep demo logins in step with env vars
+                    from app.cli import sync_demo_passwords
+
+                    changed = sync_demo_passwords(d, settings)
+                    if changed:
+                        log.info("demo passwords synced for %s", ", ".join(changed))
             except Exception:  # noqa: BLE001 - app still starts; /api/health reports the problem
                 log.exception("database initialisation failed")
         from app.ml.runtime import runtime_available
@@ -81,7 +88,29 @@ def create_app(settings: Settings | None = None, connect_db: bool = True) -> Fas
     for r in (auth.router, patients.router, appointments.router, intake.router, prescriptions.router,
               insights.router):
         app.include_router(r)
+    if settings.static_dir and Path(settings.static_dir, "index.html").exists():
+        mount_spa(app, Path(settings.static_dir))
     return app
+
+
+def mount_spa(app: FastAPI, root: Path) -> None:
+    """Serve the built React app: real files as-is, every other non-API path gets index.html."""
+    from fastapi.responses import FileResponse
+    from fastapi.staticfiles import StaticFiles
+    from starlette.exceptions import HTTPException as StarletteHTTPException
+
+    if (root / "assets").is_dir():
+        app.mount("/assets", StaticFiles(directory=root / "assets"), name="assets")
+    root = root.resolve()
+
+    @app.get("/{path:path}", include_in_schema=False)
+    def spa(path: str):
+        if path.startswith("api/"):
+            raise StarletteHTTPException(404, "Not Found")
+        file = (root / path).resolve()
+        if path and file.is_file() and root in file.parents:  # e.g. /favicon.svg; no path traversal
+            return FileResponse(file)
+        return FileResponse(root / "index.html", headers={"Cache-Control": "no-cache"})
 
 
 app = create_app()

@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.git
+data/
+brag-output/
+**/node_modules
+**/.venv
+**/__pycache__
+**/.pytest_cache
+frontend/dist
+frontend/test-results
+frontend/playwright-report
+backend/training/runs
+docs/

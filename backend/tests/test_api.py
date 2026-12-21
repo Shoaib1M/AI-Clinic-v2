@@ -245,3 +245,44 @@ def test_allergy_check_without_label_class():
     assert allergy_alerts("Cetirizine", ["CETIRIZINE"], [], "Penicillin") == []
     text = "History of hypersensitivity to any other beta-lactams (e.g., penicillins or cephalosporins)."
     assert "contraindications" in allergy_alerts("Ceftriaxone X", [], [], "penicillin", text)[0]
+
+
+def test_serves_built_spa_alongside_api(db, llm, tmp_path):
+    from app.config import get_settings
+    from app.main import create_app
+
+    (tmp_path / "assets").mkdir()
+    (tmp_path / "index.html").write_text("<!doctype html><div id=root></div>")
+    (tmp_path / "assets" / "app.js").write_text("console.log(1)")
+    (tmp_path / "favicon.svg").write_text("<svg/>")
+    c = TestClient(create_app(get_settings().model_copy(update={"static_dir": tmp_path}), connect_db=False))
+    assert "id=root" in c.get("/app/appointments/123").text  # client-side route -> index.html
+    assert c.get("/assets/app.js").text == "console.log(1)"
+    assert c.get("/favicon.svg").text == "<svg/>"
+    r = c.get("/api/does-not-exist")
+    assert r.status_code == 404 and r.json()["error"]["code"] == "NOT_FOUND"  # API 404s stay JSON
+    assert c.get("/api/health").status_code == 200
+    assert "id=root" in c.get("/..%2F..%2Fsecrets").text  # no path traversal: falls back to index.html
+
+
+def test_demo_accounts_hidden_in_production_unless_enabled(db, llm):
+    from app.config import get_settings
+    from app.routers.auth import demo_accounts
+
+    prod = get_settings().model_copy(update={"app_env": "production"})
+    assert demo_accounts(prod)["data"] == []
+    shown = demo_accounts(prod.model_copy(update={"show_demo_accounts": True}))["data"]
+    assert [a["username"] for a in shown] == ["dr.mehta", "frontdesk"]
+
+
+def test_sync_demo_passwords(db, users):
+    from app.cli import sync_demo_passwords
+    from app.config import get_settings
+    from app.security import hash_password, verify_password
+
+    db.users.insert_one({"username": "dr.mehta", "role": "doctor", "full_name": "Dr",
+                         "password_hash": hash_password("old-password")})
+    s = get_settings().model_copy(update={"demo_doctor_password": "new-pass", "demo_frontdesk_password": ""})
+    assert sync_demo_passwords(db, s) == ["dr.mehta"]
+    assert verify_password("new-pass", db.users.find_one({"username": "dr.mehta"})["password_hash"])
+    assert sync_demo_passwords(db, s) == []  # idempotent

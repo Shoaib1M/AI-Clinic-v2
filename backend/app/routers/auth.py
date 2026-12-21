@@ -64,8 +64,8 @@ def me(user: dict = Depends(current_user)):
 
 @router.get("/demo-accounts")
 def demo_accounts(settings: Settings = Depends(get_settings)):
-    """Shown on the sign-in page in development only."""
-    if settings.app_env == "production":
+    """Shown on the sign-in page in development, or in production when SHOW_DEMO_ACCOUNTS=true."""
+    if settings.app_env == "production" and not settings.show_demo_accounts:
         return {"data": []}
     return {"data": [
         {"username": "dr.mehta", "role": "doctor", "password": settings.demo_doctor_password or None},

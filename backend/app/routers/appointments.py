@@ -149,7 +149,7 @@ def intake_link(appt_id: str, user=Depends(staff)):
     audit.record("intake.link_issued", user, "appointment", appt_id)
     from app.config import get_settings
 
-    return {"data": {"token": token, "url": f"{get_settings().public_app_url}/intake/{token}"}}
+    return {"data": {"token": token, "url": f"{get_settings().app_url}/intake/{token}"}}
 
 
 @router.post("/{appt_id}/diagnosis")
