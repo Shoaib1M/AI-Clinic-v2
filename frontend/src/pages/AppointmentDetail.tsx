@@ -460,7 +460,13 @@ type Label = { available: boolean; message?: string; generic_name?: string; clas
 function Prescription({ a }: { a: Appointment }) {
   const qc = useQueryClient()
   const { notify, fail } = useToast()
-  const [diagnosis, setDiagnosis] = useState(a.final_diagnosis?.condition ?? a.final_diagnosis?.other_text ?? '')
+  const recorded = a.final_diagnosis?.condition ?? a.final_diagnosis?.other_text ?? ''
+  const [diagnosis, setDiagnosis] = useState(recorded)
+  const [diagnosisEdited, setDiagnosisEdited] = useState(false)
+  // follow the recorded diagnosis (often recorded after this panel appears) until the doctor edits the field
+  useEffect(() => {
+    if (!diagnosisEdited) setDiagnosis(recorded)
+  }, [recorded, diagnosisEdited])
   const [meds, setMeds] = useState<Med[]>([{ name: '', dose: '', frequency: '', duration: '', notes: '' }])
   const [advice, setAdvice] = useState('')
   const [follow, setFollow] = useState('')
@@ -485,7 +491,7 @@ function Prescription({ a }: { a: Appointment }) {
     <section className="card" style={{ padding: 20 }}>
       <div className="section-title"><h3>Prescription</h3><span className="muted" style={{ fontSize: 12 }}>written by you; AI never adds drugs</span></div>
       <div className="grid" style={{ gap: 12 }}>
-        <Field label="Diagnosis" error={errors.diagnosis}><input className="input" value={diagnosis} onChange={(e) => setDiagnosis(e.target.value)} /></Field>
+        <Field label="Diagnosis" error={errors.diagnosis}><input className="input" value={diagnosis} onChange={(e) => { setDiagnosis(e.target.value); setDiagnosisEdited(true) }} /></Field>
         {meds.map((x, i) => (
           <div key={i} className="panel" style={{ padding: 12, borderRadius: 14 }}>
             <DrugInput value={x.name} onChange={(v) => setMed(i, 'name', v)} onInspect={() => x.name.trim().length > 1 && setInspect(x.name)} />
