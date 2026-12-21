@@ -46,7 +46,7 @@ One turn, all on CPU in well under a millisecond (excluding HTTP):
    EIG(g)   = H(p) − [ p_yes·H(p | yes) + p_no·H(p | no) ]
    ```
 
-   The look-ahead uses the likelihood table (Bayes update) so all 214 candidates are scored in
+   The look-ahead uses the likelihood table (Bayes update) so all 209 candidate questions are scored in
    one vectorised step; the classifier is re-run only on the real answer. A "yes" to a question
    with follow-ups (pain, skin, swelling) forces its **detail card** (location, character,
    intensity) next.

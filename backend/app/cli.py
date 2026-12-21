@@ -17,7 +17,7 @@ from app import db as database
 from app.config import get_settings
 from app.db import next_seq, utcnow
 from app.llm.gemini import LLM, set_llm
-from app.security import hash_password
+from app.security import hash_password, verify_password
 
 PATIENTS = [  # fictional people
     ("Aarav Sharma", "M", 1987), ("Meera Iyer", "F", 1992), ("Rohan Gupta", "M", 1975), ("Ananya Das", "F", 2001),
@@ -93,13 +93,20 @@ def seed(reset: bool, use_connected: bool = False) -> None:
     rt = get_runtime()
     rng = random.Random(7)
 
+    min_len = 8 if s.app_env == "production" else 3
+
     def user(username, role, full_name, pw, specialty=None):
-        if not pw or len(pw) < 8:
-            raise SystemExit(f"Set DEMO_{'DOCTOR' if role == 'doctor' else 'FRONTDESK'}_PASSWORD (8+ chars) in .env")
+        var = f"DEMO_{'DOCTOR' if role == 'doctor' else 'FRONTDESK'}_PASSWORD"
+        if not pw or len(pw) < min_len:
+            raise SystemExit(f"Set {var} ({min_len}+ characters) in .env")
         db.users.update_one({"username": username}, {"$setOnInsert": {
             "username": username, "role": role, "full_name": full_name, "specialty": specialty,
             "password_hash": hash_password(pw), "active": True, "created_at": utcnow()}}, upsert=True)
-        return db.users.find_one({"username": username})
+        doc = db.users.find_one({"username": username})
+        if not verify_password(pw, doc["password_hash"]):  # .env changed since the last seed: re-sync
+            db.users.update_one({"_id": doc["_id"]}, {"$set": {"password_hash": hash_password(pw)}})
+            print(f"updated the {username} password from {var}")
+        return doc
 
     d1 = user("dr.mehta", "doctor", "Dr. Anika Mehta", s.demo_doctor_password, "General Medicine")
     d2 = user("dr.rao", "doctor", "Dr. Vikram Rao", s.demo_doctor_password, "Pulmonology")
