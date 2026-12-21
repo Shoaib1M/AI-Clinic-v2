@@ -23,7 +23,7 @@ The doctor still makes every decision.
 ![Gemini](https://img.shields.io/badge/Gemini-3.8_Flash-1F5EFF?logo=googlegemini&logoColor=white)
 ![React](https://img.shields.io/badge/React_19-TypeScript-3178C6?logo=typescript&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47A248?logo=mongodb&logoColor=white)
-![Tests](https://img.shields.io/badge/tests-48_pytest_·_10_vitest_·_2_e2e-brightgreen)
+![Tests](https://img.shields.io/badge/tests-51_pytest_·_10_vitest_·_2_e2e-brightgreen)
 
 **🎬 [Demo video](https://github.com/Shoaib1M/AI-Clinic-v2/blob/main/docs/demo/ai-clinic-v2-demo.mp4) · 📖 [How it works](#-how-it-works) · 📊 [What I measured](#-what-i-measured) · 🚀 [Run it locally](#-run-it-locally)**
 
@@ -73,7 +73,7 @@ I wanted an intake that behaves like a good triage nurse:
 | 🚨 **Rules decide urgency** | Thirteen deterministic red-flag rules plus a probability-mass rule on severity-1/2 conditions. **0.4%** of urgent patients missed. Emergencies end the interview and jump the queue. |
 | 🧾 **An LLM that can't invent** | Gemini chooses symptoms only from a closed list; its note loses any citation that doesn't exist, any condition the model didn't rank and any percentage; the copilot gets numbers only from tools. |
 | 🏥 **A real clinic around it** | Calendar with clash detection, QR intake links, a status machine, RxNorm drug names, an openFDA allergy check, PDF prescriptions, live model-vs-doctor agreement, an audit log, Ctrl+K and dark mode. |
-| ✅ **Tested end to end** | 48 pytest (ML maths, agent, triage, LLM guardrails, API, PDF) · 10 Vitest · Playwright booking → phone intake → doctor review · CI on every push. |
+| ✅ **Tested end to end** | 51 pytest (ML maths, agent, triage, LLM guardrails, API, PDF) · 10 Vitest · Playwright booking → phone intake → doctor review · CI on every push. |
 
 ---
 
@@ -391,7 +391,7 @@ cd backend; uv run python -m app.cli seed          # add --reset to rebuild ever
 ### 4. Test
 
 ```powershell
-cd backend;  uv run pytest -q         # 48 tests, offline (in-memory MongoDB, fake Gemini)
+cd backend;  uv run pytest -q         # 51 tests, offline (in-memory MongoDB, fake Gemini)
 cd frontend; npm test                 # 10 tests
 cd frontend; npx playwright test      # full stack: booking → phone intake → doctor review
 ```
@@ -473,7 +473,7 @@ AI-Clinic-v2/
 │   │   └── cli.py                    seed / create-user
 │   ├── training/                     prepare · train_torch · train_trees · compare · export · evaluate_agent
 │   ├── artifacts/                    model.onnx, likelihood table, metadata, evaluation
-│   └── tests/                        48 tests
+│   └── tests/                        51 tests
 ├── frontend/                    React 19 + TypeScript
 │   ├── src/pages/                    Public · Intake · Clinic · Calendar · AppointmentDetail · Insights
 │   ├── src/components/               Shell (sidebar, Ctrl+K palette), UI primitives
@@ -526,7 +526,7 @@ AI-Clinic-v2/
 | LLM | — | Gemini parser, cited note, tool-using copilot — all guard-railed in code |
 | Backend | Flask, JWT in localStorage | FastAPI, HttpOnly cookie + CSRF, rate limiting, JSON-schema validators |
 | Clinic | Book, predict, prescribe | Calendar + clash detection, QR intake, triage queue, RxNorm/openFDA, live agreement, audit log, Ctrl+K, dark mode |
-| Tests | 80 pytest + 19 vitest | 48 pytest + 10 vitest + Playwright E2E, CI, Docker |
+| Tests | 80 pytest + 19 vitest | 51 pytest + 10 vitest + Playwright E2E, CI, Docker |
 
 ---
 
