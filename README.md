@@ -25,7 +25,7 @@ The doctor still makes every decision.
 ![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47A248?logo=mongodb&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-51_pytest_·_10_vitest_·_2_e2e-brightgreen)
 
-**🎬 [Demo video](https://github.com/Shoaib1M/AI-Clinic-v2/blob/main/docs/demo/ai-clinic-v2-demo.mp4) · 📖 [How it works](#-how-it-works) · 📊 [What I measured](#-what-i-measured) · 🚀 [Run it locally](#-run-it-locally)**
+**🌐 [Live demo](https://ai-clinic-v2.onrender.com/) · 🎬 [Demo video](https://github.com/Shoaib1M/AI-Clinic-v2/blob/main/docs/demo/ai-clinic-v2-demo.mp4) · 📖 [How it works](#-how-it-works) · 📊 [What I measured](#-what-i-measured) · 🚀 [Run it locally](#-run-it-locally)**
 
 <img src="docs/screenshots/dr_case_top.png" alt="Doctor's case view: a rule-based emergency banner, a pre-visit note written by Gemini in which every claim carries a citation chip, and the calibrated differential with a chart of how the belief sharpened question by question" width="860">
 
@@ -336,6 +336,10 @@ calibrated confidence is cheap. Synthetic patients answer perfectly, so real pat
 **Requirements:** Python 3.11–3.12 with [uv](https://docs.astral.sh/uv/), Node.js 22+, and
 (optionally) a MongoDB Atlas cluster and a Gemini API key. The trained model is committed, so no
 training or GPU is needed to run the app.
+
+> 🌐 **Try it without installing anything:** [ai-clinic-v2.onrender.com](https://ai-clinic-v2.onrender.com/) — the
+> demo accounts are listed on the sign-in page. It runs on a free instance that sleeps when idle, so the
+> first visit can take about a minute.
 
 ### 1. Install
 
